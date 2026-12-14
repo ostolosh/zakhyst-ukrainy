@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Захист України · 10–11 класи</title>
+<meta name="claude:search" content="Навчальний сайт осередку з предмета «Захист України» для 10–11 класів: модулі й теми за модельною програмою, коротка теорія, практичні заняття, тести для самоперевірки, нормативи із секундоміром і бібліотека матеріалів. Чорна шапка, жовто-синій щит, топографічні горизонталі. Схоже на шкільний підручник і журнал тренувань.">
+<meta name="description" content="Програма «Захист України» для 10–11 класів: теорія і практичні заняття до кожної теми, нормативи із секундоміром, правила безпеки, документи й матеріали осередку в одному місці.">
+<meta name="theme-color" content="#0F1115">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Захист України">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Захист України · 10–11 класи">
+<meta property="og:description" content="Теорія, практичні заняття, нормативи й матеріали осередку з предмета «Захист України».">
+<meta property="og:image" content="https://ostolosh.github.io/ProtectionOfUkraine/icons/og.png">
+<meta property="og:url" content="https://ostolosh.github.io/ProtectionOfUkraine/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap">
+<style>
+/* Захист України. Концепт: польовий журнал на топографічній карті. Чорна шапка і жовто-синій щит —
+   як на сайті «Інформатика 5–11»; горизонталі на головній; кожен напрям має власний колір, але завжди підписаний словами. */
+:root{
+  --bg:#F5F6F8; --surface:#FFFFFF; --surface-2:#ECEFF4; --fg:#0F1115; --fg-2:#4A505E; --line:#D7DCE4; --contour:#CDD5C4;
+  --brand:#1550D6; --brand-fg:#FFFFFF; --yellow:#FFD31A; --blue:#1550D6;
+  --top-bg:#0F1115; --top-fg:#F2F3F6; --top-fg2:#A6ACB8; --top-hover:#262A33; --top-cur-bg:#FFD31A; --top-cur-fg:#0F1115;
+  --ok:#17784A; --ok-bg:#E1F3E8; --bad:#B3261E; --bad-bg:#FBE6E4; --note:#7A5200; --note-bg:#FFF2D4;
+  --d-state:#1550D6; --d-lead:#4B5563; --d-fire:#5A6B14; --d-tactics:#0A767F; --d-topo:#9A5800; --d-med:#B3261E; --d-tech:#6446BC; --d-info:#B4155A; --d-civil:#C2410C;
+  --f-body:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-display:"Unbounded","Onest",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --shadow:0 1px 0 rgba(15,17,21,.04),0 6px 18px -10px rgba(15,17,21,.25);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0B0C0F; --surface:#15171C; --surface-2:#1C1F26; --fg:#F1F2F5; --fg-2:#A8AEBB; --line:#2B2F38; --contour:#232C24;
+    --brand:#FFD31A; --brand-fg:#0B0C0F; --blue:#6EA0FF;
+    --top-bg:#000; --top-fg:#F1F2F5; --top-fg2:#9AA0AD; --top-hover:#1C1F26;
+    --ok:#5FD39A; --ok-bg:#12372A; --bad:#FF8A82; --bad-bg:#43191A; --note:#FFCB6B; --note-bg:#3B2D0F;
+    --d-state:#6EA0FF; --d-lead:#A3ADBD; --d-fire:#B7C96A; --d-tactics:#4CCFD8; --d-topo:#FFAE57; --d-med:#FF8A82; --d-tech:#AD94FF; --d-info:#FF7AB0; --d-civil:#FF9B62;
+    --shadow:none; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:120px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--brand);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{margin:0;font-family:var(--f-display);font-weight:700;letter-spacing:-.01em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(28px,4.8vw,46px);line-height:1.08}
+h2{font-size:clamp(21px,3vw,27px)}
+h3{font-size:18px}
+h4{font-size:16px}
+p{margin:0 0 .8em}
+code{font-family:var(--f-mono);font-size:.9em;background:var(--surface-2);padding:.08em .35em;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.muted{color:var(--fg-2)}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--yellow);color:#0F1115;padding:8px 12px;border-radius:8px}
+.skip:focus{left:8px}
+
+/* шапка */
+.topbar{position:sticky;top:0;z-index:20;background:var(--top-bg);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--top-fg);text-decoration:none;margin-right:auto}
+.brand svg{flex:none;width:40px;height:40px}
+.brand b{font-family:var(--f-display);font-size:16px;display:block;line-height:1.1;color:var(--top-fg)}
+.brand span{display:block;font-size:13px;color:var(--top-fg2);line-height:1.25;margin-top:2px}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:var(--top-fg);text-decoration:none;padding:9px 12px;border-radius:8px;font-weight:500;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--top-hover)}
+.nav a[aria-current="page"]{background:var(--top-cur-bg);color:var(--top-cur-fg)}
+.gradebar{background:var(--surface-2);border-bottom:1px solid var(--line)}
+.gradebar .wrap{display:flex;align-items:center;gap:10px;padding-block:8px}
+.gradebar .lab{font:600 13px var(--f-mono);color:var(--fg-2);flex:none}
+.pills{display:flex;gap:6px;overflow-x:auto;padding:2px;scrollbar-width:thin}
+.pills a{flex:none;min-width:44px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font:600 15px var(--f-mono)}
+.pills a:hover{border-color:var(--brand)}
+.pills a[aria-current="page"]{background:var(--brand);border-color:var(--brand);color:var(--brand-fg)}
+
+main{padding-block:26px 56px;min-height:60vh;outline:none}
+.crumbs{font-size:14px;color:var(--fg-2);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:4px 8px}
+.crumbs a{color:var(--fg-2)}
+.crumbs i{font-style:normal;opacity:.6}
+.lead{font-size:clamp(16px,2vw,19px);color:var(--fg-2);max-width:68ch;margin-top:12px}
+.sect-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:44px 0 14px}
+.sect-h p{margin:0;color:var(--fg-2);font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:var(--brand-fg);font:600 15px var(--f-body);text-decoration:none;cursor:pointer;min-height:44px;text-align:center}
+.btn:hover{filter:brightness(1.08);text-decoration:none}
+.btn.ghost{background:var(--surface);color:var(--brand)}
+.btn.small{padding:6px 12px;min-height:38px;font-size:14px}
+.btn[disabled]{opacity:.45;cursor:not-allowed;filter:none}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--fg);text-decoration:none;line-height:1.3}
+a.chip:hover{border-color:var(--brand)}
+.dot{width:10px;height:10px;border-radius:3px;background:var(--dc,var(--brand));flex:none;display:inline-block}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.d-state{--dc:var(--d-state)}.d-lead{--dc:var(--d-lead)}.d-fire{--dc:var(--d-fire)}.d-tactics{--dc:var(--d-tactics)}.d-topo{--dc:var(--d-topo)}.d-med{--dc:var(--d-med)}.d-tech{--dc:var(--d-tech)}.d-info{--dc:var(--d-info)}.d-civil{--dc:var(--d-civil)}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:18px;box-shadow:var(--shadow)}
+.callout{border-left:4px solid var(--yellow);background:var(--note-bg);color:var(--fg);padding:12px 14px;border-radius:0 10px 10px 0;margin:0 0 1em}
+.empty{padding:28px;text-align:center;color:var(--fg-2);border:1px dashed var(--line);border-radius:12px}
+.scroll{overflow-x:auto}
+
+/* головна */
+.hero{position:relative;overflow:hidden;border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:clamp(20px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+.hero>*{position:relative}
+.topo{position:absolute!important;inset:0;width:100%;height:100%;fill:none;stroke:var(--contour);stroke-width:1.2;pointer-events:none}
+.topo .b{stroke-width:2.2}
+.hero .who{font:600 14px var(--f-mono);color:var(--fg-2);margin-bottom:10px}
+.hero .lead{color:var(--fg)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.find{margin-top:22px;position:relative;max-width:520px}
+.find label{display:block;font-size:14px;color:var(--fg-2);margin-bottom:6px}
+.find input,.field input,.field select,select.inp,input.inp{width:100%;font:16px var(--f-body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.find input:focus,.field input:focus,.field select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 25%,transparent)}
+.sres{position:absolute;left:0;right:0;top:100%;margin-top:6px;z-index:5;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);max-height:60vh;overflow:auto;padding:6px}
+.sres a{display:block;padding:9px 10px;border-radius:8px;color:var(--fg);text-decoration:none}
+.sres a:hover,.sres a:focus{background:var(--surface-2)}
+.sres small{display:block;color:var(--fg-2);font-size:13px}
+.day{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.day figcaption{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
+.day figcaption b{font-family:var(--f-display);font-size:16px}
+.day figcaption span{font-size:13px;color:var(--fg-2)}
+.cells{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.cells li{border-radius:8px;padding:8px;min-height:64px;display:flex;align-items:flex-end;font:700 22px var(--f-display)}
+.legend{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:15px}
+.legend li{display:flex;gap:10px;align-items:baseline}
+.legend .sq{width:14px;height:14px;border-radius:4px;flex:none;transform:translateY(2px)}
+.legend b{font-family:var(--f-mono);font-weight:600;min-width:2.6em;flex:none}
+.c-t{background:var(--blue);color:#fff}
+.c-p{background:var(--yellow);color:#0F1115}
+.c-s{background:#0F1115;color:var(--yellow)}
+.c-r{background:var(--surface-2);color:var(--fg);border:1px solid var(--line)}
+.share{margin:12px 0 10px;font-size:15px}
+.share b{font-family:var(--f-display);font-size:22px}
+.zones{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.zones li{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--surface-2)}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:380px){.cells li{font-size:17px;padding:6px 5px;min-height:52px}}
+.ann{display:grid;gap:10px;margin-bottom:18px}
+.ann .card{border-left:6px solid var(--yellow);padding:14px 16px}
+.ann h3{font-size:16px;margin-bottom:4px}
+.ann p{margin:0;color:var(--fg-2)}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.gcard{display:flex;flex-direction:column;gap:12px}
+.gcard .top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.gcard .big{font:700 64px/0.9 var(--f-display);color:var(--brand);letter-spacing:-.04em}
+.gcard .stats{display:flex;gap:6px 16px;font-size:14px;color:var(--fg-2);flex-wrap:wrap;justify-content:flex-end;text-align:right}
+.gcard .stats b{color:var(--fg)}
+.mlist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.mlist a{display:flex;align-items:center;gap:10px;padding:8px 8px;border-radius:8px;color:var(--fg);text-decoration:none}
+.mlist a:hover{background:var(--surface-2)}
+.mlist .t{flex:1}
+.mlist .h{font:600 13px var(--f-mono);color:var(--fg-2);flex:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.tile{display:flex;flex-direction:column;gap:6px;color:var(--fg);text-decoration:none}
+.tile:hover{border-color:var(--brand)}
+.tile b{font-family:var(--f-display);font-size:17px}
+.tile span{color:var(--fg-2);font-size:15px}
+
+/* програма, модуль */
+.mhead{border-radius:16px;padding:clamp(18px,3.5vw,32px);background:color-mix(in srgb,var(--dc) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--dc) 35%,var(--line))}
+.mhead .kick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:15px;color:var(--fg-2)}
+.facts b{font:700 22px var(--f-display);color:var(--fg);display:block;line-height:1.1}
+.grid2{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.trow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);text-decoration:none}
+.trow:hover{border-color:var(--brand)}
+.trow .no{font:700 18px var(--f-display);color:var(--dc,var(--brand));min-width:2.6ch}
+.trow b{font-size:17px;line-height:1.3;display:block}
+.trow p{margin:4px 0 0;color:var(--fg-2);font-size:15px}
+.trow .side{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font:600 13px var(--f-mono);color:var(--fg-2)}
+.done{display:inline-flex;align-items:center;gap:4px;color:var(--ok);background:var(--ok-bg);padding:2px 8px;border-radius:999px;font:600 12px var(--f-body)}
+.res li{margin-bottom:6px}
+.modsec{margin-top:34px}
+.modsec h2{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.modsec h2 .dot{width:14px;height:14px;border-radius:4px;transform:translateY(-1px)}
+
+/* тема */
+.kick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.skills{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;max-width:760px}
+.skills li{display:flex;gap:10px;align-items:flex-start}
+.skills svg{flex:none;margin-top:3px;color:var(--ok)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:28px 0 20px;overflow-x:auto}
+.tabs button{appearance:none;background:none;border:0;border-bottom:3px solid transparent;padding:12px 16px;font:600 16px var(--f-body);color:var(--fg-2);cursor:pointer;min-height:48px;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--brand);border-bottom-color:var(--brand)}
+.tabs button .cnt{font:600 12px var(--f-mono);background:var(--surface-2);border-radius:999px;padding:1px 7px;margin-left:6px;color:var(--fg-2)}
+.prose{max-width:760px}
+.prose h2,.prose h3{margin:28px 0 10px}
+.prose h3:first-child,.prose h2:first-child{margin-top:0}
+.prose h4{margin:20px 0 8px}
+.prose ul,.prose ol{padding-left:1.3em;margin:0 0 1em}
+.prose li{margin-bottom:6px}
+.prose li::marker{color:var(--fg-2)}
+.prose table{border-collapse:collapse;width:100%;margin:0 0 1em;font-size:15px}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.prose th{font-weight:600;background:var(--surface-2)}
+.terms{display:grid;gap:10px;margin:0;max-width:760px}
+.terms div{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface)}
+.terms dt{font-weight:700}
+.terms dd{margin:2px 0 0;color:var(--fg-2)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:16px 18px;margin-bottom:16px}
+.box h3{font-size:16px;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.box.safe{border-color:color-mix(in srgb,var(--bad) 45%,var(--line));background:color-mix(in srgb,var(--bad-bg) 55%,var(--surface))}
+.box.goal{border-color:color-mix(in srgb,var(--yellow) 70%,var(--line));background:color-mix(in srgb,var(--yellow) 14%,var(--surface))}
+.box .prose{max-width:none}
+.box ul:last-child,.box ol:last-child,.box p:last-child{margin-bottom:0}
+.eq{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.eq li{font-size:14px;padding:5px 10px;border-radius:8px;background:var(--surface-2)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:36px;padding-top:18px;border-top:1px solid var(--line)}
+.pn a{display:flex;flex-direction:column;gap:2px;max-width:48%;text-decoration:none}
+.pn a span{font-size:13px;color:var(--fg-2)}
+.pn a b{color:var(--fg);font-weight:600}
+.pn a.next{text-align:right;margin-left:auto}
+@media (max-width:560px){.pn a{max-width:100%}.pn a.next{text-align:left;margin-left:0}}
+
+/* тест */
+.quiz{max-width:760px;display:grid;gap:14px}
+.q{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;margin:0}
+.q legend{display:flex;gap:10px;font-weight:600;padding:0;margin-bottom:10px;float:left;width:100%}
+.q legend+*{clear:both}
+.qn{font:700 13px var(--f-mono);background:var(--surface-2);border-radius:6px;padding:2px 7px;flex:none;height:fit-content}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+.opt:hover{background:var(--surface-2)}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand);flex:none}
+.opt.right{background:var(--ok-bg);border-color:var(--ok)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.why{margin:8px 0 0;font-size:15px;color:var(--fg-2)}
+.q.ok{border-color:var(--ok)}
+.q.no{border-color:var(--bad)}
+.qbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.score{margin:0;font-weight:600}
+.score b{font-family:var(--f-display);font-size:20px}
+
+/* матеріали */
+.filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.4fr);gap:10px;margin:20px 0 12px}
+@media (max-width:760px){.filters{grid-template-columns:minmax(0,1fr)}}
+.field label{display:block;font-size:14px;color:var(--fg-2);margin-bottom:4px}
+.tchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tchips button{appearance:none;font:500 14px var(--f-body);padding:7px 12px;min-height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.tchips button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.mat{display:flex;flex-direction:column;gap:8px}
+.mat h3{font-family:var(--f-body);font-size:17px;font-weight:700;line-height:1.3}
+.mat h3 a{color:var(--fg);text-decoration:none}
+.mat h3 a:hover{text-decoration:underline}
+.mat p{margin:0;color:var(--fg-2);font-size:15px}
+.mat .meta{font-size:13px;color:var(--fg-2);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.mat .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.ty{font:600 12px var(--f-mono);padding:3px 8px;border-radius:6px;background:var(--surface-2);color:var(--fg)}
+.new{font:600 12px var(--f-body);padding:3px 8px;border-radius:6px;background:var(--yellow);color:#0F1115}
+.pin{font:600 12px var(--f-body);padding:3px 8px;border-radius:6px;background:var(--blue);color:#fff}
+.mhead-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end}
+
+/* нормативи */
+.sw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;background:#0F1115;color:#F2F3F6;border-radius:16px;padding:clamp(18px,3.5vw,30px);margin:20px 0 10px}
+@media (max-width:760px){.sw{grid-template-columns:minmax(0,1fr)}}
+.sw label{display:block;font-size:14px;color:#A6ACB8;margin-bottom:6px}
+.sw select{width:100%;font:16px var(--f-body);min-height:44px;border-radius:10px;padding:8px 10px;background:#1C1F26;color:#F2F3F6;border:1px solid #2B2F38}
+.swt{font:700 clamp(54px,11vw,104px)/1 var(--f-mono);letter-spacing:-.04em;color:var(--yellow);font-variant-numeric:tabular-nums}
+.swb{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.swb .btn{min-width:140px;min-height:54px;font-size:18px;background:var(--yellow);border-color:var(--yellow);color:#0F1115}
+.swb .btn.ghost{background:transparent;color:#F2F3F6;border-color:#3A3F4A}
+.swres{min-height:1.6em;margin:14px 0 0;font-size:18px;font-weight:600}
+.swres .g5{color:#5FD39A}.swres .g4{color:#6EA0FF}.swres .g3{color:#FFCB6B}.swres .g2{color:#FF8A82}
+.swlog{margin:10px 0 0;padding-left:1.3em;color:#A6ACB8;font-size:15px}
+.swhint{font-size:13px;color:#A6ACB8;margin-top:10px}
+.nlist{display:grid;gap:12px}
+.norm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
+.norm h3{font-family:var(--f-body);font-size:17px}
+.norm p{margin:6px 0 0;font-size:15px;color:var(--fg-2)}
+.marks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.marks span{font:600 14px var(--f-mono);padding:4px 10px;border-radius:8px;background:var(--surface-2)}
+.marks .m5{background:var(--ok-bg);color:var(--ok)}
+.marks .m3{background:var(--note-bg);color:var(--note)}
+@media (max-width:560px){.norm{grid-template-columns:minmax(0,1fr)}}
+
+/* документи */
+.dgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.dlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dlist li{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.dlist li:last-child{border-bottom:0;padding-bottom:0}
+.dlist small{display:block;color:var(--fg-2);font-size:14px}
+
+footer.foot{background:#0F1115;color:#C9CDD5;padding:30px 0 calc(30px + env(safe-area-inset-bottom,0px));font-size:15px}
+footer.foot .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px}
+@media (max-width:760px){footer.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+footer.foot a{color:#FFD31A}
+footer.foot b{color:#fff;font-family:var(--f-display);font-weight:500}
+footer.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.loading{padding:60px 0;text-align:center;color:var(--fg-2)}
+@media (max-width:600px){
+  .prose table{font-size:14px}
+  .stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}
+  .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--fg-2);white-space:normal}
+}
+@media (max-width:700px){.topbar{position:static}.nav a{padding:8px 10px}html{scroll-padding-top:16px}}
+@media print{.topbar,.gradebar,footer.foot,.tabs,.qbar,.acts{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1C1F26"/><path d="M32 7 53 14.5V31c0 13.6-9 22.4-21 27C20 53.4 11 44.6 11 31V14.5Z" fill="#FFD31A"/><path d="M32 12.4 48.2 18.2V31c0 10.6-6.8 17.8-16.2 21.6C22.6 48.8 15.8 41.6 15.8 31V18.2Z" fill="#0F1115"/><path d="M18.6 20.2 32 15.4l13.4 4.8V30H18.6Z" fill="#1550D6"/><path d="M18.6 32.6h26.8c-.6 8-5.7 13.6-13.4 17-7.7-3.4-12.8-9-13.4-17Z" fill="#FFD31A"/></svg>
+      <span><b id="sTitle">Захист України</b><span id="sSub">Осередок · 10–11 класи</span></span>
+    </a>
+    <nav class="nav" aria-label="Розділи">
+      <a href="#prohrama" data-nav="prohrama">Програма</a>
+      <a href="#materialy" data-nav="materialy">Матеріали</a>
+      <a href="#normatyvy" data-nav="normatyvy">Нормативи</a>
+      <a href="#bezpeka" data-nav="bezpeka">Безпека</a>
+      <a href="#navchannia" data-nav="navchannia">Як навчаємося</a>
+      <a href="#dokumenty" data-nav="dokumenty">Документи</a>
+    </nav>
+  </div>
+</header>
+<div class="gradebar" id="gradebar" hidden>
+  <div class="wrap"><span class="lab">Клас</span><nav class="pills" aria-label="Клас"><a href="#klas-10" data-g="10">10</a><a href="#klas-11" data-g="11">11</a></nav></div>
+</div>
+<main id="main" tabindex="-1"><div class="wrap" id="view"><p class="loading">Завантаження програми…</p></div></main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b id="fTitle">Захист України</b></p>
+      <p id="fAbout">Навчальний сайт осередку з предмета «Захист України».</p>
+      <p class="muted" style="color:#9AA0AD">Модулі й теми укладено за модельною навчальною програмою «Захист України. Інтегрований курс» (рекомендована наказом МОН від 08.08.2024 № 1116) і методичними рекомендаціями МОН на 2026/2027 навчальний рік. Години орієнтовні.</p>
+    </div>
+    <ul>
+      <li><a href="#dlia-vchytelia">Для вчителя: як додати матеріал</a></li>
+      <li><a href="admin/">Адмін-панель</a></li>
+      <li><a href="#dokumenty">Документи й ресурси</a></li>
+      <li><a href="#navchannia">Як навчаємося</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+{
+'use strict';
+/* ---------- Довідники ---------- */
+const DIRS = {state:'Держава і оборона', lead:'Управління', fire:'Вогнева підготовка', tactics:'Тактика', topo:'Топографія та інженерія', med:'Домедична допомога', tech:'Технології', info:'Інформаційна безпека', civil:'Цивільний захист'};
+const ZONES = ['Лекторій', 'Зона домедичної допомоги', 'Зона поводження зі зброєю', 'Зона безпілотних систем і ПК', 'Навчальний майданчик'];
+const TABS = [['teoriia', 'Теорія'], ['praktyka', 'Практика'], ['materialy', 'Матеріали'], ['test', 'Тест']];
+const DAY = ['t', 'p', 'p', 'p', 'p', 'p', 's', 'r'];
+const DAYLEG = [['t', '1', 'інструктаж з безпеки і коротка теорія в лекторії'], ['p', '2–6', 'станції: групи по черзі працюють у зонах осередку'], ['s', '7', 'сценарій, що поєднує всі навички'], ['r', '8', 'розбір і оцінки']];
+const OFFICE = /\.(pptx?|docx?|xlsx?)$/i;
+const ICON = {
+  check: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>',
+  ext: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  warn: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17.5v.5"/></svg>'
+};
+
+/* ---------- Допоміжне ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const norm = (s) => String(s ?? '').toLowerCase().replace(/[’ʼ`´']/g, "'").replace(/ё/g, 'е');
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('zu:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('zu:' + k, JSON.stringify(v)); } catch (e) { /* немає сховища */ } }
+};
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const plural = (n, one, few, many) => { const m10 = n % 10, m100 = n % 100; return n + ' ' + (m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? few : many); };
+const hours = (n) => plural(n, 'година', 'години', 'годин');
+const fmtDate = (s) => { const d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('uk-UA', {day: 'numeric', month: 'long', year: 'numeric'}); };
+const isNew = (s) => { const d = new Date(s); return !isNaN(d) && (Date.now() - d) < 14 * 864e5; };
+const safeUrl = (u) => /^https:\/\//i.test(String(u || '').trim()) ? String(u).trim() : '';
+
+/* ---------- Markdown (заголовки, списки, таблиці, примітки, жирний, курсив, посилання) ---------- */
+function inline(s) {
+  return s
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/(^|[\s(«])\*([^*\s][^*]*?)\*(?=[\s.,;:!?)»]|$)/g, '$1<i>$2</i>')
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+|#[a-z0-9-]+)\)/gi, (m, t, u) => '<a href="' + u + '"' + (u[0] === '#' ? '' : ' target="_blank" rel="noopener"') + '>' + t + '</a>');
+}
+function mdTable(rows) {
+  const cells = (r) => r.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  const head = cells(rows[0]);
+  let body = rows.slice(1);
+  if (body.length && /^[\s|:-]+$/.test(body[0])) body = body.slice(1);
+  return '<div class="scroll"><table class="stack"><thead><tr>' + head.map((c) => '<th>' + inline(c) + '</th>').join('') + '</tr></thead><tbody>' +
+    body.map((r) => '<tr>' + cells(r).map((c, j) => '<td data-l="' + (head[j] || '') + '">' + inline(c) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+}
+function md(src) {
+  const L = esc(src).split(/\r?\n/);
+  const isBlock = (l) => /^(#{2,4}\s|&gt;|\||\s*[-*]\s|\s*\d+[.)]\s)/.test(l);
+  let out = '', i = 0;
+  while (i < L.length) {
+    const l = L[i];
+    if (!l.trim()) { i++; continue; }
+    let m = l.match(/^(#{2,4})\s+(.*)$/);
+    if (m) { const h = m[1].length; out += '<h' + h + '>' + inline(m[2]) + '</h' + h + '>'; i++; continue; }
+    if (/^&gt;/.test(l)) { const b = []; while (i < L.length && /^&gt;/.test(L[i])) b.push(L[i++].replace(/^&gt;\s?/, '')); out += '<div class="callout">' + inline(b.join(' ')) + '</div>'; continue; }
+    if (/^\|.*\|\s*$/.test(l)) { const b = []; while (i < L.length && /^\|.*\|\s*$/.test(L[i])) b.push(L[i++]); out += mdTable(b); continue; }
+    const list = (re, tag) => {
+      const b = [];
+      while (i < L.length && re.test(L[i])) {
+        b.push(L[i++].replace(re, ''));
+        while (i < L.length && /^\s{2,}\S/.test(L[i]) && !re.test(L[i])) b[b.length - 1] += ' ' + L[i++].trim();
+      }
+      return '<' + tag + '>' + b.map((x) => '<li>' + inline(x) + '</li>').join('') + '</' + tag + '>';
+    };
+    if (/^\s*[-*]\s+/.test(l)) { out += list(/^\s*[-*]\s+/, 'ul'); continue; }
+    if (/^\s*\d+[.)]\s+/.test(l)) { out += list(/^\s*\d+[.)]\s+/, 'ol'); continue; }
+    const b = [l]; i++;
+    while (i < L.length && L[i].trim() && !isBlock(L[i])) b.push(L[i++]);
+    out += '<p>' + inline(b.join(' ')) + '</p>';
+  }
+  return out;
+}
+
+/* ---------- Дані ---------- */
+let D = null;
+const FILES = ['site', 'program', 'topics', 'materials', 'normatives', 'resources', 'docs', 'pages', 'announcements'];
+async function load() {
+  const got = await Promise.allSettled(FILES.map((f) => fetch('data/' + f + '.json', {cache: 'no-cache'}).then((r) => { if (!r.ok) throw new Error(f + ': ' + r.status); return r.json(); })));
+  const raw = {};
+  FILES.forEach((f, i) => { raw[f] = got[i].status === 'fulfilled' ? got[i].value : null; });
+  if (!raw.program || !raw.topics) throw new Error('Не вдалося завантажити програму.');
+  return build(raw);
+}
+function build(raw) {
+  const d = {site: raw.site || {}, grades: raw.program.grades || []};
+  d.mods = new Map();
+  d.grades.forEach((g) => (g.modules || []).forEach((m) => d.mods.set(m.id, Object.assign({}, m, {grade: g.grade}))));
+  d.topics = (raw.topics.items || []).filter((t) => !t.hide && d.mods.has(t.module));
+  d.tById = new Map(d.topics.map((t) => [t.id, t]));
+  d.tByMod = new Map();
+  d.topics.forEach((t) => { if (!d.tByMod.has(t.module)) d.tByMod.set(t.module, []); d.tByMod.get(t.module).push(t); });
+  d.mats = ((raw.materials && raw.materials.items) || []).filter((m) => !m.hide);
+  d.norms = (raw.normatives && raw.normatives.items) || [];
+  d.normNote = (raw.normatives && raw.normatives.note) || '';
+  d.res = (raw.resources && raw.resources.groups) || [];
+  d.resNote = (raw.resources && raw.resources.note) || '';
+  d.docs = (raw.docs && raw.docs.groups) || [];
+  d.pages = new Map(((raw.pages && raw.pages.pages) || []).map((p) => [p.id, p]));
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  d.ann = ((raw.announcements && raw.announcements.items) || []).filter((a) => a && a.title && !a.hide && (!a.until || new Date(a.until) >= today));
+  d.idx = d.topics.map((t) => ({t, a: norm(t.title), b: norm(t.terms.map((x) => x.t).join(' ')), c: norm(t.lead + ' ' + t.skills.join(' ')), e: norm(t.theory + ' ' + t.practice.goal + ' ' + t.practice.steps)}));
+  return d;
+}
+const modOf = (t) => D.mods.get(t.module);
+const gradeTopics = (g) => D.topics.filter((t) => t.grade === g);
+const modTopics = (id) => D.tByMod.get(id) || [];
+const tnum = (t) => modOf(t).n + '.' + t.order;
+const matsFor = (pred) => D.mats.filter(pred);
+const progress = () => store.get('quiz', {});
+
+/* ---------- Спільні шматки ---------- */
+function modChip(m, link = true) {
+  const inner = '<span class="dot"></span>' + esc(m.grade + ' кл. · М' + m.n + ' · ' + (DIRS[m.dir] || m.title));
+  return link ? '<a class="chip d-' + esc(m.dir) + '" href="#modul-' + esc(m.id) + '">' + inner + '</a>' : '<span class="chip d-' + esc(m.dir) + '">' + inner + '</span>';
+}
+function doneChip(key) {
+  const p = progress()[key];
+  if (!p || !p.n) return '';
+  return '<span class="done">' + ICON.check + 'тест ' + p.c + '/' + p.n + '</span>';
+}
+function dayFigure() {
+  return '<figure class="day"><figcaption><b>Навчальний день в осередку</b><span>Інтенсив 8 уроків · приклад</span></figcaption>' +
+    '<ol class="cells" aria-hidden="true">' + DAY.map((c, i) => '<li class="c-' + c + '">' + (i + 1) + '</li>').join('') + '</ol>' +
+    '<ul class="legend">' + DAYLEG.map((x) => '<li><span class="sq c-' + x[0] + '"></span><b>' + x[1] + '</b><span>' + x[2] + '</span></li>').join('') + '</ul>' +
+    '<p class="share"><b>6 із 8</b> уроків — практика. МОН радить приділяти практиці до 80 % часу.</p>' +
+    '<ul class="zones" aria-label="Зони осередку">' + ZONES.map((z) => '<li>' + z + '</li>').join('') + '</ul></figure>';
+}
+function matHref(m) { return m.file ? encodeURI(m.file) : safeUrl(m.url); }
+function matCard(m) {
+  const href = matHref(m);
+  const t = m.topic && D.tById.get(m.topic), mod = m.module && D.mods.get(m.module);
+  const where = t ? '<a href="#tema-' + esc(t.id) + '">Тема ' + esc(tnum(t)) + ' · ' + esc(t.title) + '</a>' : mod ? '<a href="#modul-' + esc(mod.id) + '">' + esc(mod.grade + ' кл. · Модуль ' + mod.n) + '</a>' : (m.grade ? esc(m.grade + ' клас') : 'Загальне');
+  const office = m.file && OFFICE.test(m.file) ? (() => { try { return 'https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(new URL(href, location.href).href); } catch (e) { return ''; } })() : '';
+  return '<article class="card mat">' +
+    '<div class="chips"><span class="ty">' + esc(m.type) + '</span>' + (m.pinned ? '<span class="pin">Важливе</span>' : '') + (isNew(m.date) ? '<span class="new">Нове</span>' : '') + '</div>' +
+    '<h3>' + (href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(m.title) + '</a>' : esc(m.title)) + '</h3>' +
+    (m.about ? '<p>' + esc(m.about) + '</p>' : '') +
+    '<div class="meta"><span>' + where + '</span>' + (m.source ? '<span>' + esc(m.source) + '</span>' : '') + (m.date ? '<span>' + esc(fmtDate(m.date)) + '</span>' : '') + '</div>' +
+    '<div class="acts">' + (href ? '<a class="btn small" href="' + esc(href) + '" target="_blank" rel="noopener">Відкрити ' + ICON.ext + '</a>' : '<span class="muted">Немає файлу чи посилання</span>') +
+    (office ? '<a class="btn small ghost" href="' + esc(office) + '" target="_blank" rel="noopener">Переглянути онлайн</a>' : '') + '</div></article>';
+}
+function matGrid(list, empty) {
+  return list.length ? '<div class="mats">' + list.map(matCard).join('') + '</div>' : '<p class="empty">' + empty + '</p>';
+}
+const addLink = '<a class="btn ghost" href="admin/#/collections/materials/new">Додати матеріал</a>';
+
+/* ---------- Сторінки ---------- */
+function vHome() {
+  const s = D.site;
+  const ann = D.ann.length ? '<div class="ann">' + D.ann.map((a) => '<div class="card"><h3>' + esc(a.title) + '</h3>' + (a.text ? '<p>' + esc(a.text) + '</p>' : '') + (safeUrl(a.link) ? '<p><a href="' + esc(safeUrl(a.link)) + '" target="_blank" rel="noopener">Докладніше</a></p>' : '') + '</div>').join('') + '</div>' : '';
+  const grades = D.grades.map((g) => {
+    const ts = gradeTopics(g.grade);
+    return '<article class="card gcard"><div class="top"><a class="big" href="#klas-' + g.grade + '" aria-label="' + esc(g.title) + '">' + g.grade + '</a><div class="stats"><span>' + plural(g.modules.length, 'модуль', 'модулі', 'модулів').replace(/^(\d+)/, '<b>$1</b>') + '</span><span>' + plural(ts.length, 'тема', 'теми', 'тем').replace(/^(\d+)/, '<b>$1</b>') + '</span><span><b>' + g.hours + '</b> год</span></div></div>' +
+      '<ul class="mlist">' + g.modules.map((m) => '<li><a class="d-' + esc(m.dir) + '" href="#modul-' + esc(m.id) + '"><span class="dot"></span><span class="t">' + esc(m.title) + '</span><span class="h">' + m.hours + ' год</span></a></li>').join('') + '</ul>' +
+      '<a class="btn ghost" href="#klas-' + g.grade + '">Усі теми ' + esc(g.title) + '</a></article>';
+  }).join('');
+  const latest = D.mats.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 6);
+  return ann + '<section class="hero">' + TOPO +
+    '<div><p class="who">' + esc(s.school || 'Осередок · 10–11 класи') + '</p><h1>' + esc(s.title || 'Захист України') + '</h1>' +
+    '<p class="lead">Практика понад теорію: тренінги в осередку, нормативи й матеріали до кожної теми модельної програми для <span style="white-space:nowrap">10–11 класів</span>.</p>' +
+    '<div class="cta"><a class="btn" href="#klas-10">10 клас</a><a class="btn" href="#klas-11">11 клас</a><a class="btn ghost" href="#materialy">Матеріали</a></div>' +
+    '<div class="find"><label for="q">Знайти тему за назвою чи терміном</label><input id="q" type="search" autocomplete="off" placeholder="Наприклад: турнікет, азимут, РЕБ" aria-controls="sres"><div class="sres" id="sres" hidden></div></div></div>' +
+    dayFigure() + '</section>' +
+    '<div class="sect-h"><h2>Програма</h2><p>' + D.topics.length + ' тем · по 70 годин на рік · 2 години на тиждень</p></div><div class="grades">' + grades + '</div>' +
+    '<div class="sect-h"><h2>Нові матеріали</h2><p><a href="#materialy">Усі матеріали (' + D.mats.length + ')</a></p></div>' + matGrid(latest, 'Матеріалів ще немає. ' + addLink) +
+    '<div class="sect-h"><h2>Для занять в осередку</h2></div><div class="tiles">' +
+    '<a class="card tile" href="#normatyvy"><b>Нормативи і секундомір</b><span>Розбирання автомата, турнікет, протигаз — з оцінкою одразу.</span></a>' +
+    '<a class="card tile" href="#bezpeka"><b>Безпека</b><span>Правила для кожної зони осередку і дії під час тривоги.</span></a>' +
+    '<a class="card tile" href="#navchannia"><b>Як навчаємося</b><span>Тренінговий формат, станції, збори й оцінювання.</span></a>' +
+    '<a class="card tile" href="#dokumenty"><b>Документи й ресурси</b><span>Програма, накази МОН, рекомендовані курси й відео.</span></a></div>';
+}
+function bindHome() {
+  const q = $('#q'), box = $('#sres');
+  if (!q) return;
+  const run = () => {
+    const v = norm(q.value.trim());
+    if (v.length < 2) { box.hidden = true; box.innerHTML = ''; return; }
+    const hits = D.idx.map((x) => ({t: x.t, s: (x.a.includes(v) ? 6 : 0) + (x.b.includes(v) ? 3 : 0) + (x.c.includes(v) ? 2 : 0) + (x.e.includes(v) ? 1 : 0)})).filter((x) => x.s).sort((a, b) => b.s - a.s).slice(0, 8);
+    box.innerHTML = hits.length ? hits.map((h) => '<a href="#tema-' + esc(h.t.id) + '">' + esc(h.t.title) + '<small>' + esc(h.t.grade + ' клас · тема ' + tnum(h.t) + ' · ' + modOf(h.t).title) + '</small></a>').join('') : '<p class="muted" style="margin:8px 10px">Нічого не знайдено.</p>';
+    box.hidden = false;
+  };
+  q.addEventListener('input', run);
+  q.addEventListener('keydown', (e) => { if (e.key === 'Escape') { q.value = ''; run(); } if (e.key === 'ArrowDown') { const a = $('a', box); if (a) { e.preventDefault(); a.focus(); } } });
+}
+function vProgram() {
+  return '<h1>Програма</h1><p class="lead">Модульна програма «Захист України. Інтегрований курс»: по 70 годин у 10 і 11 класі, по 6 модулів. Порядок тем і розподіл годин учитель може змінювати.</p>' +
+    D.grades.map((g) => '<section class="modsec"><div class="sect-h" style="margin-top:20px"><h2><a href="#klas-' + g.grade + '" style="color:inherit">' + esc(g.title) + '</a></h2><p>' + plural(g.modules.length, 'модуль', 'модулі', 'модулів') + ' · ' + plural(gradeTopics(g.grade).length, 'тема', 'теми', 'тем') + ' · ' + g.hours + ' год</p></div>' +
+      '<div class="grades">' + g.modules.map((m) => '<a class="card tile d-' + esc(m.dir) + '" href="#modul-' + esc(m.id) + '"><span class="chip" style="width:fit-content"><span class="dot"></span>Модуль ' + m.n + ' · ' + esc(DIRS[m.dir] || '') + '</span><b>' + esc(m.title) + '</b><span>' + esc(m.about) + '</span><span class="num">' + plural(modTopics(m.id).length, 'тема', 'теми', 'тем') + ' · ' + m.hours + ' год</span></a>').join('') + '</div></section>').join('');
+}
+function topicRows(list) {
+  return '<ul class="tlist">' + list.map((t) => { const m = modOf(t); return '<li><a class="trow d-' + esc(m.dir) + '" href="#tema-' + esc(t.id) + '"><span class="no">' + esc(tnum(t)) + '</span><span><b>' + esc(t.title) + '</b><p>' + esc(t.lead) + '</p></span><span class="side"><span>' + t.hours + ' год</span>' + doneChip(t.id) + '</span></a></li>'; }).join('') + '</ul>';
+}
+function vGrade(g) {
+  const G = D.grades.find((x) => x.grade === g);
+  if (!G) return vNotFound();
+  return '<nav class="crumbs"><a href="#prohrama">Програма</a><i>/</i><span>' + esc(G.title) + '</span></nav><h1>' + esc(G.title) + '</h1>' +
+    '<p class="lead">' + plural(G.modules.length, 'модуль', 'модулі', 'модулів') + ', ' + plural(gradeTopics(g).length, 'тема', 'теми', 'тем') + ', ' + G.hours + ' годин на рік. Кожна тема має теорію, практичне заняття, матеріали і тест для самоперевірки.</p>' +
+    G.modules.map((m) => '<section class="modsec d-' + esc(m.dir) + '"><div class="sect-h" style="margin:0 0 12px"><h2><span class="dot"></span><a href="#modul-' + esc(m.id) + '" style="color:inherit">Модуль ' + m.n + '. ' + esc(m.title) + '</a></h2><p>' + m.hours + ' год · ' + esc(DIRS[m.dir] || '') + '</p></div>' + topicRows(modTopics(m.id)) + '</section>').join('');
+}
+function vModule(id) {
+  const m = D.mods.get(id);
+  if (!m) return vNotFound();
+  const ts = modTopics(id), mats = matsFor((x) => x.module === id), norms = D.norms.filter((n) => n.module === id);
+  const qn = ts.reduce((s, t) => s + t.quiz.length, 0);
+  return '<nav class="crumbs"><a href="#prohrama">Програма</a><i>/</i><a href="#klas-' + m.grade + '">' + m.grade + ' клас</a><i>/</i><span>Модуль ' + m.n + '</span></nav>' +
+    '<header class="mhead d-' + esc(m.dir) + '"><div class="kick">' + modChip(m, false) + '<span class="chip">' + esc(m.zone || '') + '</span></div><h1>' + esc(m.title) + '</h1><p class="lead" style="color:var(--fg)">' + esc(m.about) + '</p>' +
+    '<div class="facts"><span><b>' + m.hours + '</b>годин</span><span><b>' + ts.length + '</b>' + plural(ts.length, 'тема', 'теми', 'тем').replace(/^\d+ /, '') + '</span><span><b>' + qn + '</b>питань у тестах</span><span><b>' + mats.length + '</b>матеріалів</span></div></header>' +
+    '<div class="grid2"><section><h2 style="margin-bottom:12px">Теми</h2>' + topicRows(ts) + '</section><aside>' +
+    (m.results && m.results.length ? '<div class="box"><h3>Очікувані результати</h3><ul class="res">' + m.results.map((r) => '<li>' + esc(r) + '</li>').join('') + '</ul></div>' : '') +
+    (qn ? '<div class="box"><h3>Тест модуля</h3><p class="muted">До 12 випадкових питань з усіх тем модуля.</p><a class="btn" href="#test-' + esc(id) + '">Пройти тест</a> ' + doneChip('m:' + id) + '</div>' : '') +
+    (norms.length ? '<div class="box"><h3>Нормативи модуля</h3><ul class="res">' + norms.map((n) => '<li><a href="#normatyvy-' + esc(n.id) + '">' + esc(n.title) + '</a></li>').join('') + '</ul></div>' : '') +
+    '</aside></div><div class="sect-h"><h2>Матеріали модуля</h2>' + addLink + '</div>' + matGrid(mats, 'До цього модуля ще немає матеріалів.');
+}
+function vTopic(id, tab) {
+  const t = D.tById.get(id);
+  if (!t) return vNotFound();
+  const m = modOf(t);
+  const mats = matsFor((x) => x.topic === id);
+  const modMats = matsFor((x) => x.module === t.module && !x.topic);
+  const all = gradeTopics(t.grade), i = all.indexOf(t), prev = all[i - 1], next = all[i + 1];
+  const tabBtns = TABS.map(([k, label]) => '<button role="tab" id="tab-' + k + '" aria-controls="tp" aria-selected="' + (k === tab) + '" data-tab="' + k + '">' + label + (k === 'materialy' ? '<span class="cnt">' + mats.length + '</span>' : k === 'test' ? '<span class="cnt">' + t.quiz.length + '</span>' : '') + '</button>').join('');
+  return '<nav class="crumbs"><a href="#prohrama">Програма</a><i>/</i><a href="#klas-' + t.grade + '">' + t.grade + ' клас</a><i>/</i><a href="#modul-' + esc(m.id) + '">Модуль ' + m.n + '</a><i>/</i><span>Тема ' + esc(tnum(t)) + '</span></nav>' +
+    '<div class="kick">' + modChip(m) + '<span class="chip">' + t.hours + ' год</span>' + (t.zone ? '<span class="chip">' + esc(t.zone) + '</span>' : '') + doneChip(t.id) + '</div>' +
+    '<h1>' + esc(t.title) + '</h1><p class="lead">' + esc(t.lead) + '</p>' +
+    (t.skills.length ? '<ul class="skills" aria-label="Що вмітиме учень">' + t.skills.map((s) => '<li>' + ICON.check + '<span>' + esc(s) + '</span></li>').join('') + '</ul>' : '') +
+    '<div class="tabs" role="tablist" aria-label="Розділи теми">' + tabBtns + '</div><div id="tp" role="tabpanel">' + topicTab(t, tab, mats, modMats) + '</div>' +
+    '<nav class="pn">' + (prev ? '<a href="#tema-' + esc(prev.id) + '"><span>← Попередня</span><b>' + esc(prev.title) + '</b></a>' : '') + (next ? '<a class="next" href="#tema-' + esc(next.id) + '"><span>Наступна →</span><b>' + esc(next.title) + '</b></a>' : '') + '</nav>';
+}
+function topicTab(t, tab, mats, modMats) {
+  if (tab === 'praktyka') {
+    const p = t.practice, norms = D.norms.filter((n) => (n.topics || []).includes(t.id));
+    return '<div class="pgrid"><div>' +
+      (p.goal ? '<div class="box goal"><h3>Мета заняття</h3><p style="margin:0">' + esc(p.goal) + '</p></div>' : '') +
+      '<div class="box"><h3>Хід заняття</h3><div class="prose">' + md(p.steps) + '</div></div></div><div>' +
+      (p.safety ? '<div class="box safe"><h3>' + ICON.warn + 'Безпека</h3><div class="prose">' + md(p.safety) + '</div></div>' : '') +
+      (p.equipment.length ? '<div class="box"><h3>Обладнання</h3><ul class="eq">' + p.equipment.map((e) => '<li>' + esc(e) + '</li>').join('') + '</ul></div>' : '') +
+      (p.check ? '<div class="box"><h3>Критерії оцінювання</h3><div class="prose">' + md(p.check) + '</div></div>' : '') +
+      (norms.length ? '<div class="box"><h3>Нормативи</h3><ul class="res">' + norms.map((n) => '<li><a href="#normatyvy-' + esc(n.id) + '">' + esc(n.title) + '</a></li>').join('') + '</ul></div>' : '') +
+      '</div></div>';
+  }
+  if (tab === 'materialy') {
+    return '<div class="mhead-row" style="margin-bottom:14px"><p class="muted" style="margin:0">Презентації, відео й документи до цієї теми.</p>' + addLink + '</div>' + matGrid(mats, 'До цієї теми ще немає матеріалів.') +
+      (modMats.length ? '<div class="sect-h"><h3>Матеріали до всього модуля</h3></div>' + matGrid(modMats, '') : '');
+  }
+  if (tab === 'test') {
+    return t.quiz.length ? '<p class="muted">Тест для самоперевірки: ' + plural(t.quiz.length, 'питання', 'питання', 'питань') + '. Варіанти щоразу перемішуються.</p>' + quizForm(t.quiz, t.id) : '<p class="empty">Для цієї теми ще немає тесту.</p>';
+  }
+  return '<div class="prose">' + md(t.theory) + '</div>' +
+    (t.terms.length ? '<div class="sect-h"><h2>Терміни</h2></div><dl class="terms">' + t.terms.map((x) => '<div><dt>' + esc(x.t) + '</dt><dd>' + esc(x.d) + '</dd></div>').join('') + '</dl>' : '') +
+    '<p style="margin-top:24px"><button class="btn" data-tab="praktyka">До практичного заняття</button></p>';
+}
+function bindTopic(t) {
+  $$('.tabs [data-tab]').forEach((b) => b.addEventListener('click', () => {
+    const k = b.dataset.tab;
+    history.replaceState(null, '', '#tema-' + t.id + (k === 'teoriia' ? '' : '-' + k));
+    $$('.tabs [data-tab]').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tab === k)));
+    $('#tp').innerHTML = topicTab(t, k, matsFor((x) => x.topic === t.id), matsFor((x) => x.module === t.module && !x.topic));
+    bindQuiz(); bindTopicInner(t);
+  }));
+  bindTopicInner(t);
+}
+function bindTopicInner(t) {
+  const go = $('#tp [data-tab]');
+  if (go) go.addEventListener('click', () => { $('#tab-' + go.dataset.tab).click(); $('.tabs').scrollIntoView({block: 'start'}); });
+}
+
+/* ---------- Тести ---------- */
+let QUIZ = null;
+function quizForm(qs, key) {
+  const items = qs.map((q) => Object.assign({}, q, {order: shuffle(q.a.map((_, j) => j))}));
+  QUIZ = {items, key, src: qs};
+  return '<form class="quiz" id="quiz" novalidate>' + items.map((q, i) => '<fieldset class="q" id="q' + i + '"><legend><span class="qn">' + (i + 1) + '</span><span>' + esc(q.q) + (q.from ? ' <small class="muted">(' + esc(q.from) + ')</small>' : '') + '</span></legend>' +
+    q.order.map((j) => '<label class="opt"><input type="radio" name="q' + i + '" value="' + j + '"><span>' + esc(q.a[j]) + '</span></label>').join('') + '<p class="why" hidden></p></fieldset>').join('') +
+    '<div class="qbar"><button class="btn" type="submit">Перевірити</button><button class="btn ghost" type="button" id="qagain">Ще раз</button><p class="score" id="qscore" aria-live="polite"></p></div></form>';
+}
+function bindQuiz() {
+  const f = $('#quiz');
+  if (!f || !QUIZ) return;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const {items, key} = QUIZ;
+    const miss = items.findIndex((_, i) => !f.querySelector('input[name="q' + i + '"]:checked'));
+    if (miss >= 0 && !f.dataset.done) {
+      const left = items.filter((_, i) => !f.querySelector('input[name="q' + i + '"]:checked')).length;
+      $('#qscore').textContent = 'Дайте відповідь на всі питання: залишилося ' + left + '.';
+      $('#q' + miss).scrollIntoView({block: 'center'});
+      return;
+    }
+    let c = 0;
+    items.forEach((q, i) => {
+      const fs = $('#q' + i), ch = f.querySelector('input[name="q' + i + '"]:checked'), right = q.ok - 1, got = ch ? Number(ch.value) : -1;
+      const ok = got === right; if (ok) c++;
+      fs.classList.add(ok ? 'ok' : 'no');
+      $$('input', fs).forEach((inp) => { inp.disabled = true; const v = Number(inp.value); if (v === right) inp.parentElement.classList.add('right'); else if (v === got) inp.parentElement.classList.add('wrong'); });
+      const w = $('.why', fs); w.textContent = (ok ? 'Правильно. ' : 'Правильна відповідь: «' + q.a[right] + '». ') + (q.why || ''); w.hidden = false;
+    });
+    f.dataset.done = '1';
+    $('button[type="submit"]', f).disabled = true;
+    const n = items.length, pts = Math.max(1, Math.round(c / n * 12));
+    $('#qscore').innerHTML = 'Правильно <b>' + c + ' з ' + n + '</b> · орієнтовно ' + pts + ' ' + (pts === 1 ? 'бал' : pts < 5 ? 'бали' : 'балів') + ' з 12';
+    if (key) { const p = progress(); const old = p[key]; if (!old || c / n >= old.c / old.n) { p[key] = {c, n, at: Date.now()}; store.set('quiz', p); } }
+  });
+  $('#qagain').addEventListener('click', () => {
+    const wrap = f.parentElement;
+    const src = QUIZ.src, key = QUIZ.key, redo = QUIZ.redo;
+    f.outerHTML = quizForm(redo ? redo() : src, key);
+    QUIZ.redo = redo;
+    bindQuiz();
+    $('#quiz', wrap).scrollIntoView({block: 'start'});
+  });
+}
+function moduleQuiz(id) {
+  const all = [];
+  modTopics(id).forEach((t) => t.quiz.forEach((q) => all.push(Object.assign({}, q, {from: 'тема ' + tnum(t)}))));
+  return shuffle(all).slice(0, 12);
+}
+function vModTest(id) {
+  const m = D.mods.get(id);
+  if (!m) return vNotFound();
+  const qs = moduleQuiz(id);
+  const html = '<nav class="crumbs"><a href="#prohrama">Програма</a><i>/</i><a href="#klas-' + m.grade + '">' + m.grade + ' клас</a><i>/</i><a href="#modul-' + esc(id) + '">Модуль ' + m.n + '</a><i>/</i><span>Тест</span></nav>' +
+    '<h1>Тест модуля</h1><p class="lead">' + esc(m.title) + '. ' + plural(qs.length, 'випадкове питання', 'випадкові питання', 'випадкових питань') + ' з усіх тем модуля.</p><div style="margin-top:20px">' + quizForm(qs, 'm:' + id) + '</div>';
+  QUIZ.redo = () => moduleQuiz(id);
+  return html;
+}
+
+/* ---------- Матеріали ---------- */
+let MF = store.get('mf', {q: '', g: '', m: '', ty: ''});
+function vMaterials(preMod) {
+  if (preMod && D.mods.has(preMod)) MF = {q: '', g: String(D.mods.get(preMod).grade), m: preMod, ty: ''};
+  return '<div class="mhead-row"><div><h1>Матеріали</h1><p class="lead">Презентації, відео, документи й посібники до тем і модулів. Усе, що з\'являється для предмета, — тут, в одному місці.</p></div>' + addLink + '</div>' +
+    '<div class="filters"><div class="field"><label for="mq">Пошук</label><input id="mq" type="search" placeholder="Назва, опис, джерело" value="' + esc(MF.q) + '"></div>' +
+    '<div class="field"><label for="mg">Клас</label><select id="mg"><option value="">Усі</option><option value="10">10 клас</option><option value="11">11 клас</option></select></div>' +
+    '<div class="field"><label for="mm">Модуль</label><select id="mm"></select></div></div><div class="tchips" id="mty" aria-label="Тип матеріалу"></div><p class="muted" id="mcount" aria-live="polite"></p><div id="mlist"></div>';
+}
+function bindMaterials() {
+  const q = $('#mq'), g = $('#mg'), mm = $('#mm'), ty = $('#mty');
+  g.value = MF.g;
+  const fillMods = () => {
+    const opts = [...D.mods.values()].filter((m) => !g.value || String(m.grade) === g.value);
+    if (MF.m && !opts.some((m) => m.id === MF.m)) MF.m = '';
+    mm.innerHTML = '<option value="">Усі модулі</option>' + opts.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.grade + ' кл. · М' + m.n + ' ' + m.title) + '</option>').join('');
+    mm.value = MF.m;
+  };
+  const types = [...new Set(D.mats.map((m) => m.type))].sort((a, b) => a.localeCompare(b, 'uk'));
+  const drawTypes = () => { ty.innerHTML = ['', ...types].map((t) => '<button type="button" aria-pressed="' + (MF.ty === t) + '" data-ty="' + esc(t) + '">' + (t ? esc(t) : 'Усі типи') + '</button>').join(''); };
+  const draw = () => {
+    store.set('mf', MF);
+    const v = norm(MF.q.trim());
+    const list = D.mats.filter((m) => {
+      if (MF.ty && m.type !== MF.ty) return false;
+      if (MF.m && m.module !== MF.m) return false;
+      if (MF.g && m.grade && m.grade !== MF.g) return false;
+      if (v) { const t = m.topic && D.tById.get(m.topic); if (!norm(m.title + ' ' + m.about + ' ' + m.source + ' ' + m.type + ' ' + (t ? t.title : '')).includes(v)) return false; }
+      return true;
+    });
+    $('#mcount').textContent = list.length === D.mats.length ? 'Усього матеріалів: ' + list.length : 'Знайдено ' + list.length + ' з ' + D.mats.length;
+    $('#mlist').innerHTML = matGrid(list, D.mats.length ? 'За цими умовами нічого не знайдено.' : 'Матеріалів ще немає.');
+  };
+  fillMods(); drawTypes(); draw();
+  q.addEventListener('input', () => { MF.q = q.value; draw(); });
+  g.addEventListener('change', () => { MF.g = g.value; fillMods(); draw(); });
+  mm.addEventListener('change', () => { MF.m = mm.value; draw(); });
+  ty.addEventListener('click', (e) => { const b = e.target.closest('[data-ty]'); if (!b) return; MF.ty = b.dataset.ty; drawTypes(); draw(); });
+}
+
+/* ---------- Нормативи і секундомір ---------- */
+const SW = {t0: 0, run: false, acc: 0, raf: 0, log: [], beeped: false, ac: null};
+const fmtT = (ms) => { const s = ms / 1000, m = Math.floor(s / 60); return m + ':' + String(Math.floor(s % 60)).padStart(2, '0') + '.' + Math.floor((s * 10) % 10); };
+function marks(n) {
+  if (n.mode === 'none') return '';
+  if (n.mode === 'min') return n.t5 ? '<div class="marks"><span class="m5">не менше ' + n.t5 + ' с</span></div>' : '';
+  if (n.mode === 'range') return n.t5 && n.t4 ? '<div class="marks"><span class="m5">' + n.t5 + '–' + n.t4 + ' с</span></div>' : '';
+  const a = [];
+  if (n.t5) a.push('<span class="m5">відмінно — до ' + n.t5 + ' с</span>');
+  if (n.t4) a.push('<span>добре — до ' + n.t4 + ' с</span>');
+  if (n.t3) a.push('<span class="m3">задовільно — до ' + n.t3 + ' с</span>');
+  return a.length ? '<div class="marks" aria-label="Межі оцінок">' + a.join('') + '</div>' : '';
+}
+function verdict(n, sec) {
+  const s = Math.round(sec * 10) / 10;
+  if (!n || n.mode === 'none') return '';
+  if (n.mode === 'min') return n.t5 ? (s >= n.t5 ? '<span class="g5">Виконано: ' + n.t5 + ' с минуло.</span>' : '<span class="g2">Замало: потрібно ще ' + Math.ceil(n.t5 - s) + ' с.</span>') : '';
+  if (n.mode === 'range') return n.t5 && n.t4 ? (s < n.t5 ? '<span class="g3">Занадто швидко.</span>' : s > n.t4 ? '<span class="g2">Занадто повільно.</span>' : '<span class="g5">Темп правильний.</span>') : '';
+  if (n.t5 && s <= n.t5) return '<span class="g5">Відмінно</span> · 10–12 балів';
+  if (n.t4 && s <= n.t4) return '<span class="g4">Добре</span> · 7–9 балів';
+  if (n.t3 && s <= n.t3) return '<span class="g3">Задовільно</span> · 4–6 балів';
+  if (n.t3) return '<span class="g2">Норматив не виконано</span>';
+  if (n.t5) return '<span class="g3">Повільніше за орієнтир «відмінно» (' + n.t5 + ' с)</span>';
+  return '';
+}
+function vNorms(pick) {
+  const timed = D.norms.filter((n) => n.mode !== 'none');
+  if (pick && !timed.some((n) => n.id === pick)) pick = '';
+  const byMod = new Map();
+  D.norms.forEach((n) => { const k = n.module || ''; if (!byMod.has(k)) byMod.set(k, []); byMod.get(k).push(n); });
+  return '<h1>Нормативи</h1><p class="lead">Секундомір з оцінкою одразу після зупинки: оберіть норматив, натисніть «Старт», а потім «Стоп» (або пробіл).</p>' +
+    '<section class="sw" aria-label="Секундомір"><div><label for="swsel">Норматив</label><select id="swsel"><option value="">Без нормативу — просто час</option>' + timed.map((n) => '<option value="' + esc(n.id) + '"' + (n.id === pick ? ' selected' : '') + '>' + esc(n.title) + '</option>').join('') + '</select><p class="swhint" id="swhow"></p></div>' +
+    '<div><div class="swt" id="swt" role="timer" aria-live="off">0:00.0</div><div class="swb"><button class="btn" id="swgo" type="button">Старт</button><button class="btn ghost" id="swreset" type="button">Скинути</button></div><p class="swres" id="swres" aria-live="polite"></p><ol class="swlog" id="swlog"></ol></div></section>' +
+    (D.normNote ? '<p class="muted">' + esc(D.normNote) + '</p>' : '') +
+    [...byMod.entries()].map(([k, list]) => { const m = D.mods.get(k); return '<section class="modsec"><div class="sect-h" style="margin:24px 0 12px"><h2>' + (m ? '<span class="dot d-' + esc(m.dir) + '"></span>' + esc(m.grade + ' клас · ' + m.title) : 'Інші') + '</h2></div><div class="nlist">' +
+      list.map((n) => '<article class="card norm" id="n-' + esc(n.id) + '"><div><h3>' + esc(n.title) + '</h3>' + marks(n) + (n.how ? '<p>' + esc(n.how) + '</p>' : '') + (n.note ? '<p>' + esc(n.note) + '</p>' : '') +
+        ((n.topics || []).length ? '<p>Теми: ' + n.topics.filter((id) => D.tById.has(id)).map((id) => '<a href="#tema-' + esc(id) + '-praktyka">' + esc(tnum(D.tById.get(id)) + ' ' + D.tById.get(id).title) + '</a>').join(', ') + '</p>' : '') + '</div>' +
+        (n.mode !== 'none' ? '<div><button class="btn small ghost" type="button" data-sw="' + esc(n.id) + '">Секундомір</button></div>' : '') + '</article>').join('') + '</div></section>'; }).join('');
+}
+function bindNorms() {
+  const sel = $('#swsel'), t = $('#swt'), go = $('#swgo'), res = $('#swres'), log = $('#swlog'), how = $('#swhow');
+  const cur = () => D.norms.find((n) => n.id === sel.value);
+  const showHow = () => { const n = cur(); how.textContent = n ? (n.how || '') : 'Секундомір без оцінки.'; };
+  const tick = () => { const ms = SW.acc + (performance.now() - SW.t0); t.textContent = fmtT(ms); const n = cur(); if (n && n.mode === 'min' && n.t5 && !SW.beeped && ms >= n.t5 * 1000) { SW.beeped = true; beep(); } SW.raf = requestAnimationFrame(tick); };
+  const beep = () => { try { const ac = SW.ac; if (!ac) return; const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime + 0.6); } catch (e) { /* без звуку */ } };
+  const stop = () => {
+    cancelAnimationFrame(SW.raf); SW.acc += performance.now() - SW.t0; SW.run = false; go.textContent = 'Старт';
+    const sec = SW.acc / 1000, n = cur(), v = verdict(n, sec);
+    t.textContent = fmtT(SW.acc);
+    res.innerHTML = fmtT(SW.acc) + (v ? ' — ' + v : '');
+    SW.log.unshift({n: n ? n.title : 'Час', s: fmtT(SW.acc), v: v.replace(/<[^>]+>/g, '')});
+    SW.log = SW.log.slice(0, 8);
+    log.innerHTML = SW.log.map((x) => '<li>' + esc(x.s + ' · ' + x.n + (x.v ? ' · ' + x.v : '')) + '</li>').join('');
+  };
+  const start = () => {
+    try { SW.ac = SW.ac || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { SW.ac = null; }
+    if (!SW.run && SW.acc && res.textContent) { SW.acc = 0; }
+    SW.t0 = performance.now(); SW.run = true; SW.beeped = false; go.textContent = 'Стоп'; res.textContent = ''; tick();
+  };
+  const reset = () => { cancelAnimationFrame(SW.raf); SW.run = false; SW.acc = 0; go.textContent = 'Старт'; t.textContent = '0:00.0'; res.textContent = ''; };
+  go.addEventListener('click', () => (SW.run ? stop() : start()));
+  $('#swreset').addEventListener('click', reset);
+  sel.addEventListener('change', () => { reset(); showHow(); });
+  $$('[data-sw]').forEach((b) => b.addEventListener('click', () => { sel.value = b.dataset.sw; reset(); showHow(); $('.sw').scrollIntoView({block: 'start'}); go.focus(); }));
+  showHow();
+  reset();
+}
+document.addEventListener('keydown', (e) => {
+  if (e.code !== 'Space' || !$('#swgo')) return;
+  const tag = (e.target.tagName || '').toLowerCase();
+  if (['input', 'textarea', 'select', 'button', 'a'].includes(tag)) return;
+  e.preventDefault(); $('#swgo').click();
+});
+
+/* ---------- Сторінки з адмін-панелі, документи ---------- */
+function vPage(id) {
+  const p = D.pages.get(id);
+  if (!p) return vNotFound();
+  return '<h1>' + esc(p.title) + '</h1>' + (p.lead ? '<p class="lead">' + esc(p.lead) + '</p>' : '') +
+    (id === 'navchannia' ? '<div style="margin:24px 0;max-width:760px">' + dayFigure() + '</div>' : '') +
+    (id === 'dlia-vchytelia' ? '<p style="margin:20px 0"><a class="btn" href="admin/#/collections/materials/new">Додати матеріал</a> <a class="btn ghost" href="admin/">Відкрити адмін-панель</a></p>' : '') +
+    '<div class="prose" style="margin-top:20px">' + md(p.body) + '</div>';
+}
+function vDocs() {
+  const item = (x) => { const u = x.url ? (/^https:\/\//i.test(x.url) ? x.url : encodeURI(String(x.url).replace(/^\/+/, ''))) : ''; return '<li>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(x.title) + '</a>' : '<span>' + esc(x.title) + '</span>') + (x.note || x.about ? '<small>' + esc(x.note || x.about) + '</small>' : '') + '</li>'; };
+  return '<h1>Документи й ресурси</h1><p class="lead">Нормативна база предмета і рекомендовані МОН онлайн-курси, симулятори та відео.</p>' +
+    '<div class="sect-h"><h2>Нормативні документи</h2></div><div class="dgroups">' + D.docs.map((g) => '<section class="card"><h3 style="margin-bottom:12px">' + esc(g.title) + '</h3><ul class="dlist">' + (g.items || []).map(item).join('') + '</ul></section>').join('') + '</div>' +
+    '<div class="sect-h"><h2>Корисні ресурси</h2>' + (D.resNote ? '<p>' + esc(D.resNote) + '</p>' : '') + '</div><div class="dgroups">' + D.res.map((g) => '<section class="card"><h3 style="margin-bottom:12px">' + esc(g.title) + '</h3><ul class="dlist">' + (g.items || []).map(item).join('') + '</ul></section>').join('') + '</div>';
+}
+function vNotFound() { return '<h1>Сторінку не знайдено</h1><p class="lead">Можливо, тему перейменували або прибрали. <a href="#">На головну</a></p>'; }
+
+/* ---------- Маршрути ---------- */
+const NAV = {prohrama: 'prohrama', klas: 'prohrama', modul: 'prohrama', tema: 'prohrama', test: 'prohrama', materialy: 'materialy', normatyvy: 'normatyvy', bezpeka: 'bezpeka', navchannia: 'navchannia', dokumenty: 'dokumenty'};
+function route() {
+  const h = decodeURIComponent(location.hash.replace(/^#/, ''));
+  let m, html = '', after = null, title = '', nav = '', grade = 0;
+  if (!h || h === 'holovna') { html = vHome(); after = bindHome; }
+  else if (h === 'prohrama') { html = vProgram(); title = 'Програма'; nav = 'prohrama'; }
+  else if ((m = h.match(/^klas-(\d+)$/))) { grade = +m[1]; html = vGrade(grade); title = grade + ' клас'; nav = 'prohrama'; }
+  else if ((m = h.match(/^modul-(\d+-\d+)$/))) { const mo = D.mods.get(m[1]); grade = mo ? mo.grade : 0; html = vModule(m[1]); title = mo ? mo.title : ''; nav = 'prohrama'; }
+  else if ((m = h.match(/^test-(\d+-\d+)$/))) { const mo = D.mods.get(m[1]); grade = mo ? mo.grade : 0; html = vModTest(m[1]); after = bindQuiz; title = 'Тест модуля'; nav = 'prohrama'; }
+  else if ((m = h.match(/^tema-(\d+-\d+-\d+)(?:-(teoriia|praktyka|materialy|test))?$/))) {
+    const t = D.tById.get(m[1]); grade = t ? t.grade : 0;
+    html = vTopic(m[1], m[2] || 'teoriia'); title = t ? t.title : ''; nav = 'prohrama';
+    after = t ? () => { bindTopic(t); bindQuiz(); } : null;
+  }
+  else if ((m = h.match(/^materialy(?:-(\d+-\d+))?$/))) { html = vMaterials(m[1]); after = bindMaterials; title = 'Матеріали'; nav = 'materialy'; }
+  else if ((m = h.match(/^normatyvy(?:-([a-z0-9-]+))?$/))) { html = vNorms(m[1]); after = bindNorms; title = 'Нормативи'; nav = 'normatyvy'; }
+  else if (['navchannia', 'bezpeka', 'dlia-vchytelia'].includes(h)) { html = vPage(h); title = (D.pages.get(h) || {}).title || ''; nav = NAV[h] || ''; }
+  else if (h === 'dokumenty') { html = vDocs(); title = 'Документи й ресурси'; nav = 'dokumenty'; }
+  else { html = vNotFound(); }
+  if (SW.run) { cancelAnimationFrame(SW.raf); SW.run = false; SW.acc = 0; }
+  $('#view').innerHTML = html;
+  $$('.nav a').forEach((a) => (a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  const gb = $('#gradebar');
+  gb.hidden = nav !== 'prohrama';
+  $$('#gradebar a').forEach((a) => (Number(a.dataset.g) === grade ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  document.title = (title ? title + ' · ' : '') + (D.site.title || 'Захист України');
+  if (after) after();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Запуск ---------- */
+const TOPO = '<svg class="topo" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path d="M989 170C989 173 988 176 987 179C986 182 984 185 982 187C980 190 978 192 975 194C972 196 968 197 965 199C961 200 957 200 954 201C951 201 947 202 944 202C941 203 938 203 935 204C932 205 928 206 925 206C921 207 917 208 913 208C910 208 905 208 902 207C898 206 894 204 891 202C888 200 885 198 883 195C880 193 879 190 877 187C875 185 874 182 873 179C873 176 872 173 873 170C873 167 874 164 876 161C877 159 879 156 881 154C883 152 886 150 888 148C891 146 893 144 896 142C898 140 901 138 904 137C907 135 910 134 914 133C917 132 921 131 924 131C928 131 932 132 935 132C939 133 942 134 945 135C949 136 952 137 955 138C959 139 962 140 965 141C969 142 972 144 976 145C979 147 982 150 984 152C986 155 987 158 988 161C989 164 990 167 989 170Z"/><path d="M1043 170C1042 176 1040 182 1038 187C1035 192 1032 198 1028 202C1024 207 1019 211 1013 215C1007 218 1000 221 994 223C988 225 981 226 974 227C968 228 962 229 956 230C951 231 945 233 939 235C933 237 927 239 920 241C913 242 905 244 898 244C890 244 882 243 875 241C867 239 861 236 855 232C849 228 844 223 840 219C835 214 832 209 829 203C826 198 824 192 823 187C822 181 821 175 822 170C823 165 825 159 828 154C831 149 835 144 839 140C843 136 848 132 852 128C856 124 861 121 866 117C870 113 875 110 881 107C886 104 892 101 899 99C905 98 913 97 920 97C926 97 933 98 940 99C947 100 953 102 959 103C966 105 972 106 978 108C985 110 992 111 999 114C1005 116 1013 119 1018 122C1024 126 1030 131 1034 136C1038 141 1040 147 1042 152C1043 158 1043 164 1043 170Z"/><path d="M1096 170C1094 178 1091 187 1087 195C1084 203 1078 210 1072 217C1066 223 1058 229 1049 234C1041 239 1031 242 1021 245C1012 248 1002 250 994 252C985 254 977 255 968 258C960 260 953 263 944 267C935 270 925 274 915 277C904 279 892 282 881 282C870 282 857 280 847 277C836 274 826 268 818 262C809 257 802 249 796 242C790 235 785 227 781 219C777 211 774 203 772 195C771 187 771 178 772 170C774 162 778 154 782 147C786 139 792 133 798 127C804 120 810 115 817 109C823 103 829 98 835 92C842 87 849 81 857 77C865 72 875 68 884 66C894 63 905 62 915 62C925 62 935 64 945 65C955 67 964 69 973 71C983 73 992 75 1002 77C1012 79 1023 81 1033 85C1044 88 1054 93 1063 98C1072 104 1080 111 1085 119C1091 126 1094 135 1096 144C1097 152 1097 162 1096 170Z"/><path class="b" d="M1147 170C1145 181 1141 192 1135 202C1130 212 1122 222 1114 231C1105 239 1094 246 1083 252C1072 258 1059 263 1047 266C1035 270 1023 272 1012 275C1001 278 991 281 981 285C970 290 960 295 948 300C937 305 924 312 909 315C895 319 879 322 863 322C848 322 831 319 818 314C804 309 791 302 780 293C769 285 760 275 753 266C745 256 738 245 734 235C729 224 725 213 723 203C722 192 722 180 724 170C727 160 732 149 738 140C744 130 752 122 759 114C766 105 774 98 782 90C790 83 797 75 805 68C814 60 823 52 834 47C844 41 857 35 870 32C882 29 897 28 910 28C923 28 937 30 950 32C963 34 975 37 988 39C1001 41 1014 42 1027 45C1041 48 1056 50 1070 55C1084 60 1098 66 1110 73C1121 81 1131 91 1137 102C1144 112 1148 124 1149 135C1151 147 1150 159 1147 170Z"/><path d="M1197 170C1193 184 1188 197 1180 209C1173 222 1164 233 1153 243C1142 253 1128 262 1115 269C1101 276 1085 281 1071 286C1057 291 1043 294 1030 299C1017 303 1006 308 993 314C981 321 969 329 954 336C939 344 922 352 903 357C885 362 864 365 845 365C825 364 805 359 788 352C771 346 755 335 742 324C729 314 719 301 710 289C700 276 693 263 687 250C682 237 677 223 676 210C674 197 675 183 679 170C682 157 689 145 696 133C703 122 713 111 722 101C730 91 739 82 748 72C757 62 765 52 775 43C786 33 797 23 810 16C823 9 839 2 855 -2C871 -5 888 -6 905 -6C922 -6 938 -3 954 -1C971 0 986 3 1002 5C1019 7 1036 8 1054 11C1071 14 1091 17 1108 23C1126 29 1144 37 1157 48C1171 58 1183 71 1190 84C1197 98 1201 113 1202 127C1203 142 1200 156 1197 170Z"/><path d="M1244 170C1239 186 1232 202 1223 216C1214 230 1202 244 1189 255C1176 267 1160 277 1144 285C1128 293 1110 299 1094 305C1078 311 1063 315 1048 322C1034 329 1022 336 1007 345C992 354 977 366 959 376C941 385 919 396 897 402C875 408 848 411 825 409C802 407 778 400 757 391C737 382 720 368 705 355C690 342 678 326 668 311C657 296 649 280 642 265C636 249 631 233 630 217C629 201 631 185 635 170C639 155 648 140 656 127C665 113 676 101 685 89C695 77 704 66 714 54C724 42 732 29 744 17C756 6 770 -6 786 -15C802 -24 821 -31 840 -36C859 -40 880 -40 900 -40C920 -40 940 -37 959 -36C979 -34 997 -32 1018 -30C1038 -28 1059 -27 1081 -24C1103 -21 1127 -17 1148 -10C1169 -2 1191 9 1206 21C1222 34 1234 51 1242 67C1250 83 1252 102 1252 119C1253 136 1249 154 1244 170Z"/><path d="M1288 170C1281 188 1273 206 1262 222C1251 238 1238 254 1223 266C1207 279 1189 290 1171 300C1153 309 1134 316 1117 323C1099 331 1083 337 1068 347C1052 356 1039 367 1022 379C1005 391 987 407 965 419C943 431 917 444 890 450C864 456 832 459 805 455C778 452 750 442 727 430C705 418 685 401 669 385C652 369 639 350 628 333C616 315 606 297 600 279C593 261 588 242 587 224C586 206 589 187 594 170C599 153 609 136 619 121C628 106 639 92 649 77C660 63 669 49 679 35C690 21 699 5 713 -9C726 -22 742 -37 761 -47C779 -57 802 -65 825 -70C847 -75 872 -75 895 -75C918 -75 941 -72 964 -71C987 -69 1009 -68 1034 -67C1058 -65 1084 -65 1110 -61C1136 -58 1166 -53 1190 -44C1214 -34 1238 -21 1255 -5C1272 11 1285 31 1292 50C1300 70 1301 92 1300 112C1299 132 1294 152 1288 170Z"/><path class="b" d="M1328 170C1320 191 1310 210 1298 228C1285 246 1270 262 1253 277C1237 291 1216 303 1197 314C1178 325 1157 332 1139 342C1121 352 1105 361 1088 373C1071 385 1057 401 1038 416C1019 432 998 452 972 466C946 480 914 495 883 501C852 507 815 508 784 502C753 497 723 483 697 468C672 454 652 433 634 414C616 394 602 373 590 353C577 333 567 313 559 292C552 272 547 251 546 230C545 210 549 189 555 170C561 151 573 133 582 115C592 98 604 82 614 66C624 49 633 33 644 16C655 -1 665 -20 680 -36C695 -52 714 -68 735 -80C757 -91 784 -100 809 -105C835 -110 864 -110 890 -110C917 -111 943 -108 969 -107C996 -106 1022 -107 1051 -105C1079 -104 1111 -105 1141 -101C1171 -96 1205 -90 1232 -79C1259 -67 1286 -50 1304 -31C1322 -12 1334 12 1341 35C1347 57 1347 82 1345 105C1342 127 1336 149 1328 170Z"/><path d="M311 430C311 433 310 435 309 438C308 440 306 443 305 445C304 447 302 449 300 452C299 454 297 456 294 458C292 460 289 462 286 464C283 465 280 466 276 467C273 467 269 467 265 467C262 466 258 465 255 465C252 464 249 463 246 462C243 461 241 459 238 458C235 457 233 456 231 454C228 453 226 451 224 449C222 447 221 445 219 443C217 441 216 439 214 437C213 435 211 433 210 430C209 427 208 425 207 422C207 419 207 416 209 413C210 410 212 408 215 406C218 404 221 402 225 401C228 400 232 399 235 398C239 398 242 397 246 397C249 397 252 397 255 397C258 396 262 396 265 397C268 397 271 398 274 398C277 399 280 400 282 401C285 402 288 404 290 405C293 406 296 408 298 410C300 411 303 413 305 415C307 417 309 420 310 422C311 425 311 427 311 430Z"/><path d="M362 430C362 435 360 440 358 445C356 450 353 455 350 460C348 465 345 469 341 474C338 478 334 483 329 487C325 491 319 495 313 498C306 500 299 502 292 503C285 503 277 503 270 502C263 501 257 499 250 497C244 496 238 494 233 492C227 490 222 488 216 486C211 484 206 481 201 478C197 475 193 472 188 468C184 465 181 461 177 457C174 453 170 449 167 445C163 440 159 435 157 430C155 425 152 419 152 413C152 407 153 401 156 396C159 390 164 385 170 382C176 378 183 375 190 373C197 370 205 369 212 368C219 367 225 366 232 366C238 365 244 364 251 364C257 364 263 364 269 364C275 365 282 366 287 367C293 369 299 371 305 373C310 375 316 377 321 380C326 382 332 385 337 389C342 392 348 396 351 400C355 404 359 409 361 414C362 419 363 425 362 430Z"/><path d="M414 430C413 438 410 446 407 453C404 461 400 468 396 475C392 482 388 489 383 496C378 503 372 510 365 516C357 522 348 528 339 531C329 535 318 537 307 537C296 538 285 537 275 535C265 534 255 531 246 529C237 527 228 524 220 521C211 519 203 516 195 513C187 510 180 506 172 502C165 498 158 493 152 488C145 483 140 478 134 472C128 466 122 460 116 453C111 446 105 438 101 430C97 422 94 413 94 404C95 395 97 386 103 378C108 370 117 363 126 358C135 353 147 349 158 346C168 343 179 341 190 340C200 338 209 337 219 336C228 335 237 333 246 333C255 332 265 332 274 333C283 333 292 335 301 337C310 338 318 341 327 344C336 347 344 350 352 354C361 358 370 362 378 367C385 372 394 377 399 384C405 391 410 398 412 406C415 414 415 422 414 430Z"/><path class="b" d="M466 430C464 441 460 451 456 461C452 471 447 480 442 490C436 500 432 509 425 519C418 528 410 538 400 545C390 553 378 560 364 564C351 568 336 570 322 571C308 571 293 569 279 567C266 565 254 562 242 559C230 556 219 553 207 550C196 547 185 544 174 540C163 536 153 532 143 527C133 521 123 515 114 509C105 502 96 495 88 487C79 479 70 471 63 461C55 452 46 441 42 430C37 419 34 406 35 395C36 383 41 370 49 361C58 351 71 342 84 335C97 329 113 324 127 321C141 317 156 315 169 313C182 311 194 309 206 307C218 306 230 304 242 302C254 301 266 301 278 301C290 302 303 303 315 305C327 308 338 311 350 315C362 318 373 322 385 327C397 332 409 337 420 344C430 351 441 359 449 368C457 377 462 387 465 398C468 408 467 419 466 430Z"/><path d="M517 430C515 443 509 456 504 468C499 481 494 493 487 505C481 517 475 530 467 541C458 553 448 565 435 574C422 583 406 591 389 596C373 601 353 602 336 602C318 602 300 599 284 597C267 594 252 590 238 587C223 584 209 581 195 578C181 575 167 572 153 568C139 563 125 558 112 552C99 546 86 538 74 530C62 522 51 513 39 503C28 493 16 482 6 470C-4 458 -15 444 -20 430C-25 416 -29 399 -26 385C-23 371 -14 355 -3 343C9 332 27 321 44 314C61 306 82 302 99 298C117 294 134 292 150 289C166 286 180 283 194 280C209 278 223 274 238 272C252 271 268 269 283 269C298 270 313 271 328 274C344 276 358 280 374 284C389 288 404 293 419 299C434 305 450 312 464 320C477 329 491 339 500 351C509 362 516 376 519 389C521 402 520 417 517 430Z"/><path d="M568 430C565 446 558 461 552 476C546 491 540 505 533 520C526 535 519 550 509 564C498 578 486 592 470 602C454 613 433 622 413 627C393 631 369 632 349 632C328 632 307 627 288 625C268 622 251 618 234 615C216 612 200 610 183 607C165 603 148 601 130 596C113 591 96 586 80 578C63 571 48 562 32 552C17 543 2 532 -12 520C-27 508 -42 494 -54 479C-66 464 -79 447 -84 430C-89 413 -91 393 -86 376C-81 358 -68 341 -52 327C-36 314 -13 303 8 294C29 286 53 282 74 277C95 272 114 270 132 266C150 262 166 258 183 254C200 250 216 245 233 242C251 239 269 237 287 237C306 237 324 239 343 241C361 244 380 248 398 253C417 257 436 262 455 270C474 277 494 285 510 296C526 306 542 319 552 334C563 348 569 365 572 381C575 397 571 414 568 430Z"/><path d="M724 620C724 624 725 629 724 633C723 637 721 642 718 646C715 650 712 653 708 657C704 660 700 663 696 666C691 669 687 672 682 674C677 676 672 679 666 680C661 682 655 683 649 683C643 683 637 682 631 681C626 679 621 676 616 674C612 672 608 669 604 666C600 664 597 661 593 659C589 656 585 654 582 651C578 649 574 646 571 643C567 640 564 636 562 632C560 628 558 624 557 620C556 616 555 611 555 607C555 602 556 597 558 593C559 588 562 584 565 580C569 576 574 572 579 570C584 567 591 565 597 564C603 563 609 564 615 564C621 564 627 565 632 565C638 566 642 566 648 567C653 567 658 568 663 568C668 569 673 570 678 571C683 573 688 575 692 577C696 580 700 583 704 586C707 589 710 592 713 596C715 600 718 603 720 607C721 611 723 616 724 620Z"/><path d="M776 620C777 627 777 634 775 641C773 648 769 655 765 661C761 667 755 673 749 679C743 684 736 689 729 693C722 698 715 703 708 707C700 710 691 714 682 717C673 719 663 720 654 720C645 720 635 718 627 715C618 712 610 708 603 704C596 700 590 696 584 692C577 688 572 685 565 681C559 678 552 675 546 671C540 667 533 662 527 657C521 652 516 646 512 640C509 634 506 627 504 620C502 613 501 606 502 598C502 591 503 583 506 576C509 569 514 561 520 555C526 549 534 544 543 540C551 536 562 534 572 533C582 532 592 532 602 532C611 533 620 534 628 535C636 536 644 536 652 536C660 537 668 537 676 538C684 538 693 539 701 542C709 544 717 547 724 551C731 555 737 560 743 565C748 570 753 575 757 581C762 587 766 593 769 600C772 606 775 613 776 620Z"/><path d="M829 620C830 630 830 640 827 649C824 659 819 668 812 677C806 685 798 693 789 700C781 708 772 714 763 721C753 727 744 734 733 739C722 744 710 749 698 752C686 755 672 756 659 756C647 755 633 751 622 748C610 744 600 738 591 733C581 728 573 722 564 717C555 713 547 709 538 704C528 700 518 696 509 691C500 685 489 679 481 672C473 665 466 657 460 648C455 640 451 630 449 620C446 610 445 600 446 589C447 579 449 568 454 559C458 549 465 539 474 531C483 523 495 516 508 511C520 507 535 504 549 503C562 502 576 503 589 504C601 504 613 506 624 506C635 507 645 506 656 506C667 506 678 506 690 506C701 507 714 508 725 511C736 514 747 519 757 524C766 529 775 536 782 543C790 550 797 558 803 566C809 574 815 583 820 592C824 601 828 610 829 620Z"/><path class="b" d="M883 620C885 632 883 646 879 658C875 670 867 682 859 692C851 703 840 713 829 722C819 731 808 740 796 748C784 756 772 765 758 771C744 778 729 784 713 787C698 790 680 791 664 790C648 788 632 783 618 778C603 773 591 766 579 760C567 754 556 747 545 742C533 737 522 733 509 728C497 723 483 718 470 712C457 705 444 697 433 688C422 679 413 668 406 657C399 645 394 633 391 620C388 607 387 594 389 580C391 567 394 553 401 541C407 529 417 516 430 507C442 497 458 489 475 484C491 479 511 477 528 476C545 475 562 477 577 477C593 477 606 479 620 479C634 479 646 477 660 477C674 476 689 474 704 475C719 475 735 477 749 480C763 484 778 490 790 497C802 504 813 512 823 521C833 530 842 540 850 551C858 561 866 572 872 584C877 595 882 608 883 620Z"/></svg>';
+load().then((d) => {
+  D = d;
+  const s = D.site;
+  $('#sTitle').textContent = s.title || 'Захист України';
+  $('#sSub').textContent = s.school ? s.school : (s.subtitle || 'Осередок · 10–11 класи');
+  $('#fTitle').textContent = (s.title || 'Захист України') + (s.school ? ' · ' + s.school : '');
+  $('#fAbout').textContent = (s.about || '') + (s.contacts ? ' ' + s.contacts : '');
+  route();
+  window.addEventListener('hashchange', route);
+}).catch((e) => {
+  $('#view').innerHTML = '<h1>Не вдалося завантажити сайт</h1><p class="lead">Перевірте з\'єднання з інтернетом і оновіть сторінку.</p><p class="muted">' + esc(e.message) + '</p>';
+});
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude|anthropic/.test(location.hostname)) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+}
+</script>
+</body>
+</html>

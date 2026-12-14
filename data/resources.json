@@ -1,0 +1,49 @@
+{
+  "note": "Ресурси, рекомендовані у методичних рекомендаціях МОН на 2026/2027 навчальний рік, а також інші корисні джерела.",
+  "groups": [
+    {
+      "title": "Для вчителя",
+      "items": [
+        { "title": "Навчально-методичні матеріали з предмета «Захист України»", "url": "https://lms.e-school.net.ua/courses/course-v1:UIED+UIED_06+2025/about", "about": "Курс на платформі e-school для вчителів предмета." },
+        { "title": "Електронна військова бібліотека", "url": "https://www.ukrmilitary.com/p/military-library.html", "about": "Настанови, посібники, статути у відкритому доступі." }
+      ]
+    },
+    {
+      "title": "Тактична медицина",
+      "items": [
+        { "title": "Протоколи TCCC українською", "url": "https://tccc.org.ua/", "about": "Актуальні настанови тактичної допомоги пораненим." },
+        { "title": "Курс тактичної медицини СБУ: протокол TCCC, алгоритми MARCH і PAWS", "url": "https://youtube.com/playlist?list=PLWhDP0v1o10G4jLUB9meDOuIn5X7G4s6T", "about": "Серія відеоуроків." },
+        { "title": "Онлайн-симулятори надання допомоги LifeSaver", "url": "https://www.lifesaversim.com/ua/", "about": "Інтерактивні сценарії з домедичної допомоги." }
+      ]
+    },
+    {
+      "title": "Тактика, топографія, розвідка",
+      "items": [
+        { "title": "G7: Сили територіальної оборони ЗСУ готові до спротиву", "url": "https://sprotyvg7.com.ua/", "about": "Навчальні уроки для підготовки цивільних." },
+        { "title": "Основи військової топографії (Prometheus)", "url": "https://prometheus.org.ua/prometheus-free/basics-of-military-topography/", "about": "Безоплатний онлайн-курс." },
+        { "title": "OSINT — розвідка з відкритих джерел (Prometheus)", "url": "https://prometheus.org.ua/prometheus-free/osint-open-source-intelligence/", "about": "Безоплатний онлайн-курс." },
+        { "title": "Мобільний застосунок Drill", "url": "https://appdrills.com/uk/", "about": "Безоплатний для всіх, хто перебуває в Україні." },
+        { "title": "Combat Raccoon", "url": "https://youtube.com/@combatraccoon2021", "about": "YouTube-канал." },
+        { "title": "Вишкіл капітанів", "url": "https://youtube.com/@vyshkilkapitaniv", "about": "YouTube-канал." }
+      ]
+    },
+    {
+      "title": "Безпілотні системи",
+      "items": [
+        { "title": "Victory Drones: статті та методички для початківців", "url": "https://fpv-manuals.victory-drones.com/docs/category/%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D1%87%D0%B0%D1%82%D0%BA%D1%96%D0%B2%D1%86%D1%96%D0%B2", "about": "Посібники з FPV-дронів." },
+        { "title": "СБС Симулятор — «Знайди ворога»", "url": "https://www.killzone.training/", "about": "Тренування розпізнавання цілей." },
+        { "title": "Сили безпілотних систем", "url": "https://youtube.com/@usf_army", "about": "YouTube-канал." },
+        { "title": "Maysterfly", "url": "https://youtube.com/@maysterfly", "about": "YouTube-канал про пілотування." }
+      ]
+    },
+    {
+      "title": "Безпека і стійкість",
+      "items": [
+        { "title": "Все про мінну безпеку", "url": "https://bezpeka.info/", "about": "Офіційний ресурс про мінну безпеку." },
+        { "title": "Програма ментального здоров'я «Ти як?»", "url": "https://howareu.com/", "about": "Поради і вправи для психологічної підтримки." },
+        { "title": "Курс «Когнітивні технології»", "url": "https://victory-neurones.com/" },
+        { "title": "Курс «Історія українського громадянського суспільства»", "url": "https://courses.zrozumilo.in.ua/courses/course-v1:eef+EEF-044+Jan2024/about" }
+      ]
+    }
+  ]
+}
