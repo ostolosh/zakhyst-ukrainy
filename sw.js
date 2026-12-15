@@ -1,17 +1,15 @@
 /* Захист України: робота без інтернету (service worker застосунку).
-   Сторінку й дані (data/*.json) щоразу беремо з мережі, щоб одразу бачити нові матеріали;
+   Сторінку (в ній усі конспекти, тести й матеріали) щоразу беремо з мережі, щоб одразу бачити оновлення;
    якщо мережі немає або вона не відповідає 4 секунди — показуємо збережену копію.
    Шрифти Google зберігаються після першого завантаження.
-   Завантажені файли (uploads/), адмін-панель і запити до інших сайтів не кешуємо.
+   Запити до інших сайтів (Google Диск, YouTube, Google Таблиця вчителя) не кешуємо.
    Якщо змінюється список CORE, збільште VERSION. */
-var VERSION = 'v1';
+var VERSION = 'v2';
 var CACHE = 'zu-' + VERSION;
 var FONTS = 'zu-fonts';
 var PAGE = new URL('./', self.registration.scope).href;
-var DATA = ['site', 'program', 'topics', 'materials', 'normatives', 'resources', 'docs', 'pages', 'announcements'];
 var CORE = ['./', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'icons/maskable-192.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png']
-  .concat(DATA.map(function (f) { return 'data/' + f + '.json'; }));
+  'icons/maskable-192.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 var WAIT = 4000;
 
 self.addEventListener('install', function (e) {
@@ -32,7 +30,6 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin === self.location.origin) {
-    if (/\/(admin|uploads)\//.test(url.pathname)) return;
     if (req.mode === 'navigate') e.respondWith(page(e));
     else e.respondWith(netFirst(req));
   } else if (url.hostname === 'fonts.gstatic.com') e.respondWith(cacheFirst(req));
