@@ -419,6 +419,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px}
 .chead h1{font:inherit;margin:0;display:flex;align-items:baseline}
 .chead h1 .muted{font:500 16px var(--f-body)}
 .grades{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+/* захист тестів від копіювання */
+body:has(#qform){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#qform,#qform *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
+#qform input[type=text]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+html.veil #qform{filter:blur(10px);pointer-events:none}
+@media print{body:has(#qform) main,#qform{display:none!important}body:has(#qform)::after{content:'Під час тесту друк недоступний';display:block;padding:40px;font:16px sans-serif}}
 </style>
 </head>
 <body>
@@ -965,8 +971,12 @@ function viewKontrol(r) {
 }
 
 /* ---------- Підсумкові роботи ---------- */
-// перший модуль II семестру (усі модулі перед ним — I семестр); орієнтовно, звірте з календарним планом
-var FIN_SEM2 = { 10: '10-4', 11: '11-3' };
+// теми II семестру — за календарно-тематичним планом (дні занять 1–4 — I семестр, 5–9 — II семестр).
+// Модулі вивчаються паралельно, тому семестр визначається для кожної теми окремо.
+var FIN_S2 = {
+  10: ['10-2-1', '10-2-2', '10-2-3', '10-3-1', '10-4-1', '10-4-5', '10-5-1', '10-5-2', '10-5-3', '10-5-5', '10-6-3', '10-6-4', '10-6-5'],
+  11: ['11-1-6', '11-2-1', '11-2-2', '11-2-3', '11-2-4', '11-2-6', '11-3-5', '11-4-3', '11-4-4', '11-4-5', '11-5-1', '11-5-2', '11-5-3', '11-5-4', '11-6-1', '11-6-2', '11-6-3']
+};
 var FIN = {
   s1: { name: 'I семестр', title: 'Підсумкова робота за I семестр', per: 3, min: '25–30' },
   s2: { name: 'II семестр', title: 'Підсумкова робота за II семестр', per: 3, min: '25–30' },
@@ -974,12 +984,21 @@ var FIN = {
 };
 function finKey(g, k) { return 'f:' + g + ':' + k; }
 function finPlan(g) {
-  var mods = D[g].modules, i = mods.map(function (m) { return m.id; }).indexOf(FIN_SEM2[g]);
-  if (i <= 0) i = Math.ceil(mods.length / 2);
-  var part = function (ms) { var t = []; ms.forEach(function (m) { t = t.concat(m.topics); }); return { mods: ms, topics: t }; };
-  var a = part(mods.slice(0, i)), b = part(mods.slice(i));
-  return { kinds: ['s1', 's2', 'rik'], s1: a, s2: b, rik: { mods: mods, topics: a.topics.concat(b.topics) } };
+  var s2 = {}, mods = D[g].modules;
+  (FIN_S2[g] || []).forEach(function (id) { s2[id] = 1; });
+  var part = function (want) {
+    var ms = [], t = [];
+    mods.forEach(function (m) {
+      var mine = m.topics.filter(function (id) { return !!s2[id] === want; });
+      if (mine.length) { ms.push({ n: m.n, title: m.title, topics: mine, all: mine.length === m.topics.length }); t = t.concat(mine); }
+    });
+    return { mods: ms, topics: t };
+  };
+  var a = part(false), b = part(true);
+  return { kinds: ['s1', 's2', 'rik'], s1: a, s2: b, rik: { mods: a.mods.concat(b.mods), topics: a.topics.concat(b.topics) } };
 }
+// «М3. Назва (2 теми)» — модуль або його частина в семестрі
+function finModLine(m) { return 'М' + m.n + '. ' + m.title + (m.all ? '' : ' (' + m.topics.length + ' ' + plural(m.topics.length, 'тема', 'теми', 'тем') + ')'); }
 function drawSpread(topics, per, used) {
   var queue = shuffle(topics), qi = 0, out = [];
   used = used || {};
@@ -1044,7 +1063,7 @@ function viewPidsumkovi(r) {
   h += '<section class="sec"><div class="sec-h"><div><h3>' + r.g + ' клас · ' + PROGNAME + '</h3><p>Модельна навчальна програма «Захист України. Інтегрований курс»</p></div></div>';
   pl.kinds.forEach(function (k) {
     var part = pl[k], n = finDone(finKey(r.g, k));
-    var desc = k === 'rik' ? 'Половина питань — з тем I семестру, половина — з тем II семестру.' : part.mods.map(function (m) { return 'М' + m.n + '. ' + m.title; }).join('; ');
+    var desc = k === 'rik' ? 'Половина питань — з тем I семестру, половина — з тем II семестру.' : part.mods.map(finModLine).join('; ');
     h += '<a class="trow" href="' + href({ v: 'pidsumkova', g: r.g, kind: k }) + '"><div><div class="tt">' + FIN[k].title + '</div><div class="ti">' + esc(desc) + '</div>' +
       '<div class="tags"><span class="chip">' + finCount(k) + '</span><span class="chip">' + part.topics.length + ' ' + plural(part.topics.length, 'тема', 'теми', 'тем') + '</span><span class="chip">' + FIN[k].min + ' хв</span></div></div>' +
       '<div class="st">' + (n ? '<span class="badge num">' + n + ' ' + plural(n, 'результат', 'результати', 'результатів') + '</span>' : '') + '</div></a>';
@@ -1098,15 +1117,46 @@ function finAwayWatch() {
 }
 /* заборона копіювання в тестах */
 function testGuard() {
+  var form = function () { return document.getElementById('qform'); };
+  var isField = function (el) { return el && el.tagName === 'INPUT' && el.type === 'text'; };
   var inTest = function (e) { return e.target && e.target.closest && e.target.closest('#qform'); };
-  var stop = function (msg) { return function (e) { if (!inTest(e)) return; e.preventDefault(); if (msg) toast(msg); }; };
+  // виділення зачіпає питання (Ctrl+A, протягування мишею від заголовка тощо)
+  var selHitsTest = function () {
+    var f = form(), sel = window.getSelection && window.getSelection();
+    if (!f || !sel || sel.isCollapsed || !sel.rangeCount) return false;
+    if (isField(document.activeElement)) return false;
+    try { return sel.containsNode(f, true); } catch (e) { return false; }
+  };
+  var stop = function (msg) { return function (e) { if (!inTest(e) && !selHitsTest()) return; if (isField(e.target)) return; e.preventDefault(); if (msg) toast(msg); }; };
   document.addEventListener('copy', stop('Під час тесту копіювання вимкнено'));
   document.addEventListener('cut', stop('Під час тесту копіювання вимкнено'));
-  document.addEventListener('paste', stop('Під час тесту вставлення вимкнено'));
-  document.addEventListener('contextmenu', stop(''));
-  document.addEventListener('dragstart', stop(''));
+  document.addEventListener('paste', function (e) { if (!inTest(e)) return; e.preventDefault(); toast('Під час тесту вставлення вимкнено'); });
+  document.addEventListener('contextmenu', function (e) { if (form()) e.preventDefault(); });
+  document.addEventListener('dragstart', function (e) { if (form()) e.preventDefault(); });
   document.addEventListener('drop', stop(''));
-  document.addEventListener('selectstart', function (e) { if (inTest(e) && !(e.target.tagName === 'INPUT' && e.target.type === 'text')) e.preventDefault(); });
+  document.addEventListener('selectstart', function (e) { if (form() && !isField(e.target)) e.preventDefault(); });
+  document.addEventListener('keydown', function (e) {
+    if (!form() || !(e.ctrlKey || e.metaKey)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k === 'a' && isField(document.activeElement)) return;
+    if (['a', 'c', 'x', 'p', 's', 'u'].indexOf(k) >= 0 || e.code === 'KeyA' || e.code === 'KeyC' || e.code === 'KeyP' || e.code === 'KeyS' || e.code === 'KeyU') {
+      if ((k === 'c' || k === 'x') && isField(document.activeElement)) return;
+      e.preventDefault();
+      if (k === 'p' || e.code === 'KeyP') toast('Під час тесту друк вимкнено');
+    }
+  });
+  // клавіша PrintScreen: очищаємо буфер обміну, щоб знімок не потрапив у нього
+  document.addEventListener('keyup', function (e) {
+    if (!form() || e.key !== 'PrintScreen') return;
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(''); } catch (x) { /* ignore */ }
+    toast('Знімки екрана під час тесту заборонені');
+  });
+  // коли вікно втрачає фокус (інструмент «Ножиці», інша програма) — питання ховаються під розмиттям
+  var veil = function (on) { document.documentElement.classList.toggle('veil', !!on && !!form()); };
+  window.addEventListener('blur', function () { veil(true); });
+  window.addEventListener('focus', function () { veil(false); });
+  document.addEventListener('visibilitychange', function () { veil(document.hidden); });
+  document.addEventListener('pointerdown', function () { veil(false); });
 }
 function finStart(r, nm, cl) {
   var key = finKey(r.g, r.kind), who = finWho(nm, cl), seen = {};
@@ -1119,10 +1169,10 @@ function finStart(r, nm, cl) {
 }
 function finalStartHtml(r) {
   var pl = finPlan(r.g), part = pl[r.kind];
-  var modList = function (p) { return p.mods.map(function (m) { return 'М' + m.n + '. ' + esc(m.title); }).join('; '); };
+  var modList = function (p) { return p.mods.map(function (m) { return esc(finModLine(m)); }).join('; '); };
   var h = '<div class="two"><div class="card"><h3>Що перевіряє робота</h3>';
   if (r.kind === 'rik') h += '<p>Теми всього навчального року: половина питань — з I семестру, половина — з II семестру.</p><p><b>I семестр:</b> ' + modList(pl.s1) + '.</p><p style="margin:0"><b>II семестр:</b> ' + modList(pl.s2) + '.</p>';
-  else h += '<ul>' + part.mods.map(function (m) { return '<li>Модуль ' + m.n + '. ' + esc(m.title) + '</li>'; }).join('') + '</ul>';
+  else h += '<p>Теми, які за календарним планом вивчаються в цьому семестрі:</p><ul>' + part.mods.map(function (m) { return '<li><b>Модуль ' + m.n + '. ' + esc(m.title) + '</b>' + (m.all ? '' : '<br><small>' + m.topics.map(function (id) { return esc(TOPIC[id].t.title); }).join('; ') + '</small>') + '</li>'; }).join('') + '</ul>';
   h += '</div><div class="card"><h3>Перед початком</h3><p>Впишіть своє прізвище, ім’я та клас. Вони з’являться поруч з оцінкою і в журналі.</p>' +
     '<p class="finwarn"><b>Увага.</b> Під час роботи не перемикайтеся на інші вкладки, сторінки чи програми. Кожен вихід зі сторінки й час поза нею фіксуються, і вчитель їх бачить.</p>' +
     '<div class="form" style="margin-top:0"><label for="f-name">Прізвище та ім’я<input id="f-name" type="text" autocomplete="off" placeholder="Наприклад, Петренко Оля"></label>' +
