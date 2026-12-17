@@ -1138,7 +1138,7 @@ function finalFormHtml() {
 function finWho(nm, cl) { return (nm + '|' + cl).toLowerCase().replace(/[\s'’ʼ`.\-–—]+/g, ''); }
 // Google Таблиця вчителя для підсумкових робіт (вебзастосунок Apps Script, див. apps-script/pidsumkovi.gs).
 // Порожній url — результати зберігаються лише на цьому пристрої (у журналі).
-var RESULTS = { url: '', token: 'ZU_ke0M6m7Eya' };
+var RESULTS = { url: 'https://script.google.com/macros/s/AKfycbzQZMBkBC-kJpejMSCRPXdYod7c_r1epVpIEznPqkQFjxvmlhCNpJZ-uqOIF1rwXJOi2A/exec', token: 'ZU_ke0M6m7Eya' };
 var finSending = false;
 var RETAKE = { step: 1, max: 5 };
 function finPenalty(n) { return n <= 1 ? 0 : RETAKE.step * (n - 1); }

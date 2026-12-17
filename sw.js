@@ -4,7 +4,7 @@
    Шрифти Google зберігаються після першого завантаження.
    Запити до інших сайтів (Google Диск, YouTube, Google Таблиця вчителя) не кешуємо.
    Якщо змінюється список CORE, збільште VERSION. */
-var VERSION = 'v2';
+var VERSION = 'v3';
 var CACHE = 'zu-' + VERSION;
 var FONTS = 'zu-fonts';
 var PAGE = new URL('./', self.registration.scope).href;
